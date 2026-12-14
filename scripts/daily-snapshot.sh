@@ -16,13 +16,19 @@ cd "$REPO"
 # Leave the checkout on main however the run ends. The script exists only on
 # main: on 2026-12-11 a failed gh-pages push left the checkout on gh-pages and
 # every later run exited 127 (script not found).
-# Off main, the only uncommitted changes are the data/ copies made for the
-# gh-pages deploy; they block a plain checkout, so force it. site/data keeps
-# the originals. On main, do nothing: a forced checkout there would discard a
-# staged snapshot.
+# On gh-pages, the data/ copies made for the deploy block a plain checkout, so
+# discard them first (site/data keeps the originals). Nothing else is
+# discarded: on any other branch the checkout is plain, and on main nothing
+# runs, so a staged snapshot or unrelated work is kept.
 return_to_main() {
-    [ "$(git branch --show-current)" = "main" ] && return 0
-    git checkout -q -f main || echo "WARNING: could not return to main"
+    local branch
+    branch=$(git branch --show-current)
+    [ "$branch" = "main" ] && return 0
+    if [ "$branch" = "gh-pages" ]; then
+        git reset -q -- data/ || true
+        git checkout -q -- data/ || true
+    fi
+    git checkout -q main || echo "WARNING: could not return to main"
 }
 trap return_to_main EXIT
 
