@@ -13,6 +13,11 @@ echo "=== $(date) ==="
 
 cd "$REPO"
 
+# Leave the checkout on main however the run ends. The script exists only on
+# main: on 2026-12-11 a failed gh-pages push left the checkout on gh-pages and
+# every later run exited 127 (script not found).
+trap 'git checkout -q main || echo "WARNING: could not return to main"' EXIT
+
 # Pull latest to avoid conflicts
 git pull --ff-only || { echo "Pull failed — manual intervention needed"; exit 1; }
 
