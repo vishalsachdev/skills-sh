@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "model": "gemini-2.5-flash",
   "taxonomy_version": 1,
   "taxonomy": [
@@ -22,502 +22,490 @@
       "name": "ai-video-generation",
       "source": "beltsh/superpowers",
       "category": "AI & ML",
-      "installs": 26773
-    },
-    {
-      "name": "twitter-automation",
-      "source": "beltsh/superpowers",
-      "category": "Browser & Automation",
-      "installs": 26755
+      "installs": 26762
     },
     {
       "name": "ai-image-generation",
       "source": "beltsh/superpowers",
       "category": "AI & ML",
-      "installs": 26755
+      "installs": 26747
+    },
+    {
+      "name": "twitter-automation",
+      "source": "beltsh/superpowers",
+      "category": "Browser & Automation",
+      "installs": 26747
     },
     {
       "name": "ai-avatar-video",
       "source": "beltsh/superpowers",
       "category": "AI & ML",
-      "installs": 26754
+      "installs": 26747
     },
     {
       "name": "agent-browser",
       "source": "vercel-labs/agent-browser",
       "category": "Browser & Automation",
-      "installs": 25442
+      "installs": 23194
     },
     {
       "name": "design-mobile-apps",
       "source": "designed-by-ai/skills",
       "category": "Mobile",
-      "installs": 18866
+      "installs": 18690
     },
     {
       "name": "find-skills",
       "source": "vercel-labs/skills",
       "category": "Developer Workflow",
-      "installs": 14198
+      "installs": 13687
     },
     {
       "name": "hyperframes",
       "source": "heygen-com/hyperframes",
       "category": "Uncategorized",
-      "installs": 11619
+      "installs": 11221
     },
     {
       "name": "hyperframes-cli",
       "source": "heygen-com/hyperframes",
       "category": "Uncategorized",
-      "installs": 11233
+      "installs": 10937
     },
     {
       "name": "media-use",
       "source": "heygen-com/hyperframes",
       "category": "Uncategorized",
-      "installs": 10967
+      "installs": 10795
     },
     {
       "name": "hyperframes-registry",
       "source": "heygen-com/hyperframes",
       "category": "Uncategorized",
-      "installs": 10705
+      "installs": 10477
     },
     {
       "name": "reverse-any-video",
       "source": "heygen-com/hyperframes",
       "category": "Uncategorized",
-      "installs": 10379
+      "installs": 9958
     },
     {
       "name": "style-sampling",
       "source": "heygen-com/hyperframes",
       "category": "Uncategorized",
-      "installs": 10370
-    },
-    {
-      "name": "microsoft-foundry",
-      "source": "microsoft/azure-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 9572
-    },
-    {
-      "name": "azure-deploy",
-      "source": "microsoft/azure-skills",
-      "category": "DevOps & CI/CD",
-      "installs": 9565
-    },
-    {
-      "name": "azure-prepare",
-      "source": "microsoft/azure-skills",
-      "category": "Developer Workflow",
-      "installs": 9565
-    },
-    {
-      "name": "azure-validate",
-      "source": "microsoft/azure-skills",
-      "category": "DevOps & CI/CD",
-      "installs": 9565
-    },
-    {
-      "name": "azure-diagnostics",
-      "source": "microsoft/azure-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 9565
-    },
-    {
-      "name": "azure-enterprise-infra-planner",
-      "source": "microsoft/azure-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 9564
-    },
-    {
-      "name": "azure-storage",
-      "source": "microsoft/azure-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 9563
-    },
-    {
-      "name": "azure-resource-visualizer",
-      "source": "microsoft/azure-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 9563
-    },
-    {
-      "name": "azure-ai",
-      "source": "microsoft/azure-skills",
-      "category": "AI & ML",
-      "installs": 9563
-    },
-    {
-      "name": "azure-resource-lookup",
-      "source": "microsoft/azure-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 9563
-    },
-    {
-      "name": "entra-app-registration",
-      "source": "microsoft/azure-skills",
-      "category": "Security & Auth",
-      "installs": 9562
-    },
-    {
-      "name": "azure-messaging",
-      "source": "microsoft/azure-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 9562
-    },
-    {
-      "name": "azure-compliance",
-      "source": "microsoft/azure-skills",
-      "category": "Security & Auth",
-      "installs": 9562
-    },
-    {
-      "name": "azure-kubernetes",
-      "source": "microsoft/azure-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 9561
-    },
-    {
-      "name": "azure-aigateway",
-      "source": "microsoft/azure-skills",
-      "category": "AI & ML",
-      "installs": 9561
-    },
-    {
-      "name": "azure-kusto",
-      "source": "microsoft/azure-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 9561
-    },
-    {
-      "name": "appinsights-instrumentation",
-      "source": "microsoft/azure-skills",
-      "category": "DevOps & CI/CD",
-      "installs": 9561
-    },
-    {
-      "name": "azure-reliability",
-      "source": "microsoft/azure-skills",
-      "category": "Uncategorized",
-      "installs": 9560
-    },
-    {
-      "name": "azure-compute",
-      "source": "microsoft/azure-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 9560
-    },
-    {
-      "name": "azure-quotas",
-      "source": "microsoft/azure-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 9560
-    },
-    {
-      "name": "azure-upgrade",
-      "source": "microsoft/azure-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 9560
-    },
-    {
-      "name": "azure-cloud-migrate",
-      "source": "microsoft/azure-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 9559
-    },
-    {
-      "name": "azure-app-onboard",
-      "source": "microsoft/azure-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 9559
-    },
-    {
-      "name": "azure-app-onboard-prereq",
-      "source": "microsoft/azure-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 9559
-    },
-    {
-      "name": "entra-agent-id",
-      "source": "microsoft/azure-skills",
-      "category": "Uncategorized",
-      "installs": 9559
-    },
-    {
-      "name": "discover-azure-skills",
-      "source": "microsoft/azure-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 9559
-    },
-    {
-      "name": "azure-appservice-deploy",
-      "source": "microsoft/azure-skills",
-      "category": "Uncategorized",
-      "installs": 9558
-    },
-    {
-      "name": "airunway-aks-setup",
-      "source": "microsoft/azure-skills",
-      "category": "Uncategorized",
-      "installs": 9558
+      "installs": 9926
     },
     {
       "name": "remotion-best-practices",
       "source": "remotion-dev/skills",
       "category": "Developer Workflow",
-      "installs": 8778
+      "installs": 8580
+    },
+    {
+      "name": "microsoft-foundry",
+      "source": "microsoft/azure-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 8482
+    },
+    {
+      "name": "appinsights-instrumentation",
+      "source": "microsoft/azure-skills",
+      "category": "DevOps & CI/CD",
+      "installs": 8476
+    },
+    {
+      "name": "azure-validate",
+      "source": "microsoft/azure-skills",
+      "category": "DevOps & CI/CD",
+      "installs": 8476
+    },
+    {
+      "name": "azure-appservice-deploy",
+      "source": "microsoft/azure-skills",
+      "category": "Uncategorized",
+      "installs": 8475
+    },
+    {
+      "name": "azure-ai",
+      "source": "microsoft/azure-skills",
+      "category": "AI & ML",
+      "installs": 8475
+    },
+    {
+      "name": "azure-diagnostics",
+      "source": "microsoft/azure-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 8475
+    },
+    {
+      "name": "azure-compliance",
+      "source": "microsoft/azure-skills",
+      "category": "Security & Auth",
+      "installs": 8475
+    },
+    {
+      "name": "azure-kubernetes",
+      "source": "microsoft/azure-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 8475
+    },
+    {
+      "name": "azure-deploy",
+      "source": "microsoft/azure-skills",
+      "category": "DevOps & CI/CD",
+      "installs": 8475
+    },
+    {
+      "name": "azure-prepare",
+      "source": "microsoft/azure-skills",
+      "category": "Developer Workflow",
+      "installs": 8475
+    },
+    {
+      "name": "azure-quotas",
+      "source": "microsoft/azure-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 8475
+    },
+    {
+      "name": "azure-enterprise-infra-planner",
+      "source": "microsoft/azure-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 8474
+    },
+    {
+      "name": "azure-reliability",
+      "source": "microsoft/azure-skills",
+      "category": "Uncategorized",
+      "installs": 8474
+    },
+    {
+      "name": "azure-compute",
+      "source": "microsoft/azure-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 8474
+    },
+    {
+      "name": "azure-aigateway",
+      "source": "microsoft/azure-skills",
+      "category": "AI & ML",
+      "installs": 8474
+    },
+    {
+      "name": "entra-app-registration",
+      "source": "microsoft/azure-skills",
+      "category": "Security & Auth",
+      "installs": 8474
+    },
+    {
+      "name": "azure-resource-visualizer",
+      "source": "microsoft/azure-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 8474
+    },
+    {
+      "name": "azure-messaging",
+      "source": "microsoft/azure-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 8473
+    },
+    {
+      "name": "azure-app-onboard",
+      "source": "microsoft/azure-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 8473
+    },
+    {
+      "name": "entra-agent-id",
+      "source": "microsoft/azure-skills",
+      "category": "Uncategorized",
+      "installs": 8473
+    },
+    {
+      "name": "azure-cloud-migrate",
+      "source": "microsoft/azure-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 8473
+    },
+    {
+      "name": "airunway-aks-setup",
+      "source": "microsoft/azure-skills",
+      "category": "Uncategorized",
+      "installs": 8473
+    },
+    {
+      "name": "azure-resource-lookup",
+      "source": "microsoft/azure-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 8473
+    },
+    {
+      "name": "azure-storage",
+      "source": "microsoft/azure-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 8473
+    },
+    {
+      "name": "discover-azure-skills",
+      "source": "microsoft/azure-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 8473
+    },
+    {
+      "name": "azure-app-onboard-prereq",
+      "source": "microsoft/azure-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 8473
+    },
+    {
+      "name": "azure-kusto",
+      "source": "microsoft/azure-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 8473
+    },
+    {
+      "name": "azure-upgrade",
+      "source": "microsoft/azure-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 8473
     },
     {
       "name": "cloud-sandbox",
       "source": "whytryharder/superpowers",
       "category": "Uncategorized",
-      "installs": 8535
+      "installs": 8416
     },
     {
       "name": "remotion-captions",
       "source": "remotion-dev/skills",
       "category": "Frontend & UI",
-      "installs": 8110
+      "installs": 7849
     },
     {
       "name": "remotion-render",
       "source": "remotion-dev/skills",
       "category": "Frontend & UI",
-      "installs": 8096
+      "installs": 7838
     },
     {
       "name": "remotion-create",
       "source": "remotion-dev/skills",
       "category": "Frontend & UI",
-      "installs": 8065
+      "installs": 7811
     },
     {
       "name": "remotion-markup",
       "source": "remotion-dev/skills",
       "category": "Frontend & UI",
-      "installs": 8018
+      "installs": 7736
     },
     {
       "name": "remotion-studio",
       "source": "remotion-dev/skills",
       "category": "Platform SDK",
-      "installs": 7981
+      "installs": 7701
     },
     {
       "name": "remotion-multimedia",
       "source": "remotion-dev/skills",
       "category": "Frontend & UI",
-      "installs": 7948
+      "installs": 7682
     },
     {
       "name": "remotion-elements",
       "source": "remotion-dev/skills",
       "category": "Uncategorized",
-      "installs": 7920
+      "installs": 7646
     },
     {
       "name": "remotion-docs",
       "source": "remotion-dev/skills",
       "category": "Documentation & Writing",
-      "installs": 7919
+      "installs": 7645
     },
     {
       "name": "remotion-maps",
       "source": "remotion-dev/skills",
       "category": "Platform SDK",
-      "installs": 7911
+      "installs": 7633
     },
     {
       "name": "remotion-interactivity",
       "source": "remotion-dev/skills",
       "category": "Frontend & UI",
-      "installs": 7908
+      "installs": 7628
     },
     {
       "name": "remotion-upgrade",
       "source": "remotion-dev/skills",
       "category": "Developer Workflow",
-      "installs": 7888
+      "installs": 7606
     },
     {
       "name": "remotion-saas",
       "source": "remotion-dev/skills",
       "category": "Platform SDK",
-      "installs": 7869
+      "installs": 7598
     },
     {
       "name": "remotion-license",
       "source": "remotion-dev/skills",
       "category": "Uncategorized",
-      "installs": 7854
+      "installs": 7577
     },
     {
       "name": "grilling",
       "source": "mattpocock/skills",
       "category": "AI & ML",
-      "installs": 6080
+      "installs": 5871
     },
     {
       "name": "grill-me",
       "source": "mattpocock/skills",
       "category": "AI & ML",
-      "installs": 5692
+      "installs": 5484
     },
     {
       "name": "agent-browser",
       "source": "beltsh/superpowers",
       "category": "Browser & Automation",
-      "installs": 5092
+      "installs": 5061
     },
     {
       "name": "frontend-design",
       "source": "anthropics/skills",
       "category": "Frontend & UI",
-      "installs": 4731
+      "installs": 4565
     },
     {
       "name": "domain-modeling",
       "source": "mattpocock/skills",
       "category": "Backend & API",
-      "installs": 4595
+      "installs": 4476
     },
     {
       "name": "grill-with-docs",
       "source": "mattpocock/skills",
       "category": "AI & ML",
-      "installs": 4581
-    },
-    {
-      "name": "tdd",
-      "source": "mattpocock/skills",
-      "category": "Testing & QA",
-      "installs": 4217
-    },
-    {
-      "name": "thinkui",
-      "source": "thinkui.xyz",
-      "category": "Uncategorized",
-      "installs": 4212
+      "installs": 4367
     },
     {
       "name": "web-design-guidelines",
       "source": "vercel-labs/agent-skills",
       "category": "Developer Workflow",
-      "installs": 4191
+      "installs": 4298
     },
     {
-      "name": "code-review",
-      "source": "mattpocock/skills",
-      "category": "Developer Workflow",
-      "installs": 4130
-    },
-    {
-      "name": "remotion-to-hyperframes",
-      "source": "heygen-com/hyperframes",
+      "name": "thinkui",
+      "source": "thinkui.xyz",
       "category": "Uncategorized",
-      "installs": 4125
+      "installs": 4228
     },
     {
-      "name": "handoff",
+      "name": "tdd",
       "source": "mattpocock/skills",
-      "category": "Developer Workflow",
-      "installs": 4106
+      "category": "Testing & QA",
+      "installs": 4152
     },
     {
       "name": "codebase-design",
       "source": "mattpocock/skills",
       "category": "Backend & API",
-      "installs": 4071
+      "installs": 4065
     },
     {
-      "name": "slideshow",
+      "name": "remotion-to-hyperframes",
       "source": "heygen-com/hyperframes",
       "category": "Uncategorized",
-      "installs": 4057
+      "installs": 4060
     },
     {
       "name": "lark-shared",
       "source": "open.feishu.cn",
       "category": "Platform SDK",
-      "installs": 4006
+      "installs": 4018
     },
     {
       "name": "lark-doc",
       "source": "open.feishu.cn",
       "category": "Platform SDK",
-      "installs": 4001
+      "installs": 4008
     },
     {
-      "name": "to-spec",
+      "name": "code-review",
       "source": "mattpocock/skills",
       "category": "Developer Workflow",
-      "installs": 3980
+      "installs": 3996
     },
     {
-      "name": "prototype",
-      "source": "mattpocock/skills",
-      "category": "Developer Workflow",
-      "installs": 3939
-    },
-    {
-      "name": "figma",
+      "name": "slideshow",
       "source": "heygen-com/hyperframes",
       "category": "Uncategorized",
-      "installs": 3935
-    },
-    {
-      "name": "to-tickets",
-      "source": "mattpocock/skills",
-      "category": "Developer Workflow",
-      "installs": 3930
-    },
-    {
-      "name": "improve-codebase-architecture",
-      "source": "mattpocock/skills",
-      "category": "Backend & API",
-      "installs": 3914
-    },
-    {
-      "name": "diagnosing-bugs",
-      "source": "mattpocock/skills",
-      "category": "Developer Workflow",
-      "installs": 3891
-    },
-    {
-      "name": "outclass-design",
-      "source": "outclass.design",
-      "category": "Uncategorized",
-      "installs": 3832
-    },
-    {
-      "name": "writing-for-agents",
-      "source": "mattpocock/skills",
-      "category": "Developer Workflow",
-      "installs": 3816
-    },
-    {
-      "name": "setup-matt-pocock-skills",
-      "source": "mattpocock/skills",
-      "category": "Platform SDK",
-      "installs": 3792
+      "installs": 3976
     },
     {
       "name": "lark-sheets",
       "source": "open.feishu.cn",
       "category": "Platform SDK",
-      "installs": 3791
+      "installs": 3969
+    },
+    {
+      "name": "handoff",
+      "source": "mattpocock/skills",
+      "category": "Developer Workflow",
+      "installs": 3938
+    },
+    {
+      "name": "to-spec",
+      "source": "mattpocock/skills",
+      "category": "Developer Workflow",
+      "installs": 3885
+    },
+    {
+      "name": "figma",
+      "source": "heygen-com/hyperframes",
+      "category": "Uncategorized",
+      "installs": 3876
+    },
+    {
+      "name": "outclass-design",
+      "source": "outclass.design",
+      "category": "Uncategorized",
+      "installs": 3834
+    },
+    {
+      "name": "diagnosing-bugs",
+      "source": "mattpocock/skills",
+      "category": "Developer Workflow",
+      "installs": 3820
+    },
+    {
+      "name": "to-tickets",
+      "source": "mattpocock/skills",
+      "category": "Developer Workflow",
+      "installs": 3814
+    },
+    {
+      "name": "prototype",
+      "source": "mattpocock/skills",
+      "category": "Developer Workflow",
+      "installs": 3787
+    },
+    {
+      "name": "improve-codebase-architecture",
+      "source": "mattpocock/skills",
+      "category": "Backend & API",
+      "installs": 3782
     },
     {
       "name": "implement",
       "source": "mattpocock/skills",
       "category": "Developer Workflow",
-      "installs": 3772
+      "installs": 3710
     },
     {
-      "name": "research",
+      "name": "writing-for-agents",
       "source": "mattpocock/skills",
       "category": "Developer Workflow",
       "installs": 3703
@@ -526,3079 +514,3031 @@
       "name": "lark-drive",
       "source": "open.feishu.cn",
       "category": "Platform SDK",
-      "installs": 3691
-    },
-    {
-      "name": "google-agents-cli-deploy",
-      "source": "google/agents-cli",
-      "category": "Uncategorized",
-      "installs": 3660
-    },
-    {
-      "name": "google-agents-cli-adk-code",
-      "source": "google/agents-cli",
-      "category": "Uncategorized",
-      "installs": 3655
-    },
-    {
-      "name": "google-agents-cli-publish",
-      "source": "google/agents-cli",
-      "category": "Uncategorized",
-      "installs": 3653
+      "installs": 3698
     },
     {
       "name": "lark-wiki",
       "source": "open.feishu.cn",
       "category": "Platform SDK",
-      "installs": 3640
-    },
-    {
-      "name": "google-agents-cli-eval",
-      "source": "google/agents-cli",
-      "category": "Uncategorized",
-      "installs": 3629
+      "installs": 3663
     },
     {
       "name": "lark-base",
       "source": "open.feishu.cn",
       "category": "Platform SDK",
-      "installs": 3629
-    },
-    {
-      "name": "google-agents-cli-workflow",
-      "source": "google/agents-cli",
-      "category": "Uncategorized",
-      "installs": 3629
-    },
-    {
-      "name": "google-agents-cli-observability",
-      "source": "google/agents-cli",
-      "category": "Uncategorized",
-      "installs": 3628
-    },
-    {
-      "name": "google-agents-cli-scaffold",
-      "source": "google/agents-cli",
-      "category": "Uncategorized",
-      "installs": 3628
-    },
-    {
-      "name": "lark-im",
-      "source": "open.feishu.cn",
-      "category": "Platform SDK",
-      "installs": 3621
-    },
-    {
-      "name": "lark-markdown",
-      "source": "open.feishu.cn",
-      "category": "Uncategorized",
-      "installs": 3620
-    },
-    {
-      "name": "lark-whiteboard",
-      "source": "open.feishu.cn",
-      "category": "Platform SDK",
-      "installs": 3618
-    },
-    {
-      "name": "lark-task",
-      "source": "open.feishu.cn",
-      "category": "Platform SDK",
-      "installs": 3616
-    },
-    {
-      "name": "lark-skill-maker",
-      "source": "open.feishu.cn",
-      "category": "Platform SDK",
-      "installs": 3616
-    },
-    {
-      "name": "lark-contact",
-      "source": "open.feishu.cn",
-      "category": "Platform SDK",
-      "installs": 3615
+      "installs": 3658
     },
     {
       "name": "lark-calendar",
       "source": "open.feishu.cn",
       "category": "Platform SDK",
-      "installs": 3615
+      "installs": 3646
+    },
+    {
+      "name": "lark-im",
+      "source": "open.feishu.cn",
+      "category": "Platform SDK",
+      "installs": 3645
+    },
+    {
+      "name": "lark-contact",
+      "source": "open.feishu.cn",
+      "category": "Platform SDK",
+      "installs": 3641
     },
     {
       "name": "lark-meeting",
       "source": "open.feishu.cn",
       "category": "Platform SDK",
-      "installs": 3614
+      "installs": 3640
     },
     {
-      "name": "lark-event",
+      "name": "lark-markdown",
       "source": "open.feishu.cn",
-      "category": "Platform SDK",
-      "installs": 3614
+      "category": "Uncategorized",
+      "installs": 3639
     },
     {
-      "name": "lark-slides",
+      "name": "lark-task",
       "source": "open.feishu.cn",
       "category": "Platform SDK",
-      "installs": 3614
+      "installs": 3639
     },
     {
-      "name": "lark-workflow-standup-report",
+      "name": "lark-whiteboard",
       "source": "open.feishu.cn",
       "category": "Platform SDK",
-      "installs": 3613
-    },
-    {
-      "name": "lark-approval",
-      "source": "open.feishu.cn",
-      "category": "Platform SDK",
-      "installs": 3613
-    },
-    {
-      "name": "lark-workflow-meeting-summary",
-      "source": "open.feishu.cn",
-      "category": "Platform SDK",
-      "installs": 3613
-    },
-    {
-      "name": "lark-okr",
-      "source": "open.feishu.cn",
-      "category": "Platform SDK",
-      "installs": 3612
-    },
-    {
-      "name": "lark-openapi-explorer",
-      "source": "open.feishu.cn",
-      "category": "Platform SDK",
-      "installs": 3611
-    },
-    {
-      "name": "lark-attendance",
-      "source": "open.feishu.cn",
-      "category": "Platform SDK",
-      "installs": 3611
+      "installs": 3638
     },
     {
       "name": "lark-mail",
       "source": "open.feishu.cn",
       "category": "Platform SDK",
-      "installs": 3610
+      "installs": 3637
+    },
+    {
+      "name": "lark-okr",
+      "source": "open.feishu.cn",
+      "category": "Platform SDK",
+      "installs": 3636
+    },
+    {
+      "name": "lark-workflow-meeting-summary",
+      "source": "open.feishu.cn",
+      "category": "Platform SDK",
+      "installs": 3636
+    },
+    {
+      "name": "lark-approval",
+      "source": "open.feishu.cn",
+      "category": "Platform SDK",
+      "installs": 3636
+    },
+    {
+      "name": "lark-workflow-standup-report",
+      "source": "open.feishu.cn",
+      "category": "Platform SDK",
+      "installs": 3635
+    },
+    {
+      "name": "lark-slides",
+      "source": "open.feishu.cn",
+      "category": "Platform SDK",
+      "installs": 3635
+    },
+    {
+      "name": "lark-openapi-explorer",
+      "source": "open.feishu.cn",
+      "category": "Platform SDK",
+      "installs": 3635
+    },
+    {
+      "name": "lark-event",
+      "source": "open.feishu.cn",
+      "category": "Platform SDK",
+      "installs": 3635
+    },
+    {
+      "name": "lark-attendance",
+      "source": "open.feishu.cn",
+      "category": "Platform SDK",
+      "installs": 3635
     },
     {
       "name": "lark-apps",
       "source": "open.feishu.cn",
       "category": "Uncategorized",
-      "installs": 3608
+      "installs": 3635
     },
     {
-      "name": "wayfinder",
-      "source": "mattpocock/skills",
-      "category": "Developer Workflow",
-      "installs": 3605
+      "name": "lark-skill-maker",
+      "source": "open.feishu.cn",
+      "category": "Platform SDK",
+      "installs": 3634
     },
     {
       "name": "lark-note",
       "source": "open.feishu.cn",
       "category": "Uncategorized",
-      "installs": 3590
+      "installs": 3614
     },
     {
-      "name": "retro",
+      "name": "setup-matt-pocock-skills",
+      "source": "mattpocock/skills",
+      "category": "Platform SDK",
+      "installs": 3572
+    },
+    {
+      "name": "research",
       "source": "mattpocock/skills",
       "category": "Developer Workflow",
-      "installs": 3516
-    },
-    {
-      "name": "teach",
-      "source": "mattpocock/skills",
-      "category": "Documentation & Writing",
-      "installs": 3504
-    },
-    {
-      "name": "triage",
-      "source": "mattpocock/skills",
-      "category": "Developer Workflow",
-      "installs": 3456
-    },
-    {
-      "name": "design-taste-frontend",
-      "source": "leonxlnx/taste-skill",
-      "category": "Uncategorized",
-      "installs": 3387
-    },
-    {
-      "name": "python-executor",
-      "source": "beltsh/superpowers",
-      "category": "Uncategorized",
-      "installs": 3380
-    },
-    {
-      "name": "web-search",
-      "source": "beltsh/superpowers",
-      "category": "Uncategorized",
-      "installs": 3380
-    },
-    {
-      "name": "remotion-render",
-      "source": "beltsh/superpowers",
-      "category": "Uncategorized",
-      "installs": 3380
-    },
-    {
-      "name": "agent-tools",
-      "source": "beltsh/superpowers",
-      "category": "Uncategorized",
-      "installs": 3380
-    },
-    {
-      "name": "infsh-cli",
-      "source": "beltsh/superpowers",
-      "category": "Uncategorized",
-      "installs": 3380
-    },
-    {
-      "name": "pr",
-      "source": "mattpocock/skills",
-      "category": "Developer Workflow",
-      "installs": 3345
-    },
-    {
-      "name": "ask-matt",
-      "source": "mattpocock/skills",
-      "category": "AI & ML",
-      "installs": 3334
-    },
-    {
-      "name": "to-questionnaire",
-      "source": "mattpocock/skills",
-      "category": "Documentation & Writing",
-      "installs": 3321
-    },
-    {
-      "name": "vercel-react-best-practices",
-      "source": "vercel-labs/agent-skills",
-      "category": "Developer Workflow",
-      "installs": 3240
-    },
-    {
-      "name": "wait-what",
-      "source": "mattpocock/skills",
-      "category": "Developer Workflow",
-      "installs": 3199
-    },
-    {
-      "name": "wizard",
-      "source": "mattpocock/skills",
-      "category": "Developer Workflow",
-      "installs": 3195
-    },
-    {
-      "name": "implement-spec",
-      "source": "mattpocock/skills",
-      "category": "Developer Workflow",
-      "installs": 3184
-    },
-    {
-      "name": "anti-prose-slop",
-      "source": "proseify.xyz",
-      "category": "Documentation & Writing",
-      "installs": 3112
-    },
-    {
-      "name": "ai-video-generation",
-      "source": "101-skills/superpowers",
-      "category": "AI & ML",
-      "installs": 3104
-    },
-    {
-      "name": "ai-image-generation",
-      "source": "101-skills/superpowers",
-      "category": "AI & ML",
-      "installs": 3056
-    },
-    {
-      "name": "ai-avatar-video",
-      "source": "101-skills/superpowers",
-      "category": "AI & ML",
-      "installs": 3056
-    },
-    {
-      "name": "twitter-automation",
-      "source": "101-skills/superpowers",
-      "category": "Browser & Automation",
-      "installs": 3053
-    },
-    {
-      "name": "agent-wrapped",
-      "source": "heygen-com/hyperframes",
-      "category": "Uncategorized",
-      "installs": 2888
+      "installs": 3567
     },
     {
       "name": "skill-security",
       "source": "superagent-ai/skills",
       "category": "Uncategorized",
-      "installs": 2888
+      "installs": 3463
     },
     {
       "name": "ci-cd-security",
       "source": "superagent-ai/skills",
       "category": "Uncategorized",
-      "installs": 2886
+      "installs": 3456
+    },
+    {
+      "name": "wayfinder",
+      "source": "mattpocock/skills",
+      "category": "Developer Workflow",
+      "installs": 3455
+    },
+    {
+      "name": "retro",
+      "source": "mattpocock/skills",
+      "category": "Developer Workflow",
+      "installs": 3385
+    },
+    {
+      "name": "agent-tools",
+      "source": "beltsh/superpowers",
+      "category": "Uncategorized",
+      "installs": 3382
+    },
+    {
+      "name": "remotion-render",
+      "source": "beltsh/superpowers",
+      "category": "Uncategorized",
+      "installs": 3382
+    },
+    {
+      "name": "web-search",
+      "source": "beltsh/superpowers",
+      "category": "Uncategorized",
+      "installs": 3382
+    },
+    {
+      "name": "python-executor",
+      "source": "beltsh/superpowers",
+      "category": "Uncategorized",
+      "installs": 3382
+    },
+    {
+      "name": "infsh-cli",
+      "source": "beltsh/superpowers",
+      "category": "Uncategorized",
+      "installs": 3382
+    },
+    {
+      "name": "teach",
+      "source": "mattpocock/skills",
+      "category": "Documentation & Writing",
+      "installs": 3341
+    },
+    {
+      "name": "triage",
+      "source": "mattpocock/skills",
+      "category": "Developer Workflow",
+      "installs": 3303
+    },
+    {
+      "name": "ask-matt",
+      "source": "mattpocock/skills",
+      "category": "AI & ML",
+      "installs": 3300
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "source": "vercel-labs/agent-skills",
+      "category": "Developer Workflow",
+      "installs": 3286
+    },
+    {
+      "name": "pr",
+      "source": "mattpocock/skills",
+      "category": "Developer Workflow",
+      "installs": 3224
+    },
+    {
+      "name": "to-questionnaire",
+      "source": "mattpocock/skills",
+      "category": "Documentation & Writing",
+      "installs": 3214
+    },
+    {
+      "name": "anti-prose-slop",
+      "source": "proseify.xyz",
+      "category": "Documentation & Writing",
+      "installs": 3191
+    },
+    {
+      "name": "design-taste-frontend",
+      "source": "leonxlnx/taste-skill",
+      "category": "Uncategorized",
+      "installs": 3149
+    },
+    {
+      "name": "ai-video-generation",
+      "source": "101-skills/superpowers",
+      "category": "AI & ML",
+      "installs": 3122
+    },
+    {
+      "name": "ai-image-generation",
+      "source": "101-skills/superpowers",
+      "category": "AI & ML",
+      "installs": 3080
+    },
+    {
+      "name": "ai-avatar-video",
+      "source": "101-skills/superpowers",
+      "category": "AI & ML",
+      "installs": 3079
+    },
+    {
+      "name": "twitter-automation",
+      "source": "101-skills/superpowers",
+      "category": "Browser & Automation",
+      "installs": 3077
+    },
+    {
+      "name": "google-agents-cli-adk-code",
+      "source": "google/agents-cli",
+      "category": "Uncategorized",
+      "installs": 3069
+    },
+    {
+      "name": "implement-spec",
+      "source": "mattpocock/skills",
+      "category": "Developer Workflow",
+      "installs": 3064
+    },
+    {
+      "name": "google-agents-cli-deploy",
+      "source": "google/agents-cli",
+      "category": "Uncategorized",
+      "installs": 3064
+    },
+    {
+      "name": "wait-what",
+      "source": "mattpocock/skills",
+      "category": "Developer Workflow",
+      "installs": 3059
+    },
+    {
+      "name": "google-agents-cli-publish",
+      "source": "google/agents-cli",
+      "category": "Uncategorized",
+      "installs": 3057
+    },
+    {
+      "name": "google-agents-cli-workflow",
+      "source": "google/agents-cli",
+      "category": "Uncategorized",
+      "installs": 3037
+    },
+    {
+      "name": "wizard",
+      "source": "mattpocock/skills",
+      "category": "Developer Workflow",
+      "installs": 3037
+    },
+    {
+      "name": "google-agents-cli-observability",
+      "source": "google/agents-cli",
+      "category": "Uncategorized",
+      "installs": 3036
+    },
+    {
+      "name": "google-agents-cli-scaffold",
+      "source": "google/agents-cli",
+      "category": "Uncategorized",
+      "installs": 3036
+    },
+    {
+      "name": "google-agents-cli-eval",
+      "source": "google/agents-cli",
+      "category": "Uncategorized",
+      "installs": 3036
+    },
+    {
+      "name": "agent-wrapped",
+      "source": "heygen-com/hyperframes",
+      "category": "Uncategorized",
+      "installs": 2915
+    },
+    {
+      "name": "ui-taste",
+      "source": "uizze.sh",
+      "category": "Frontend & UI",
+      "installs": 2851
     },
     {
       "name": "emil-design-eng",
       "source": "emilkowalski/skills",
       "category": "Frontend & UI",
-      "installs": 2720
-    },
-    {
-      "name": "impeccable",
-      "source": "pbakaus/impeccable",
-      "category": "Uncategorized",
-      "installs": 2651
+      "installs": 2622
     },
     {
       "name": "apple-design",
       "source": "emilkowalski/skills",
       "category": "Frontend & UI",
-      "installs": 2557
+      "installs": 2547
     },
     {
-      "name": "git-guardrails-claude-code",
-      "source": "mattpocock/skills",
-      "category": "AI & ML",
-      "installs": 2351
-    },
-    {
-      "name": "loop-me",
-      "source": "mattpocock/skills",
-      "category": "Developer Workflow",
-      "installs": 2336
-    },
-    {
-      "name": "scaffold-exercises",
-      "source": "mattpocock/skills",
-      "category": "Documentation & Writing",
-      "installs": 2330
-    },
-    {
-      "name": "migrate-to-shoehorn",
-      "source": "mattpocock/skills",
-      "category": "Developer Workflow",
-      "installs": 2323
-    },
-    {
-      "name": "writing-shape",
-      "source": "mattpocock/skills",
-      "category": "Documentation & Writing",
-      "installs": 2318
-    },
-    {
-      "name": "claude-handoff",
-      "source": "mattpocock/skills",
-      "category": "AI & ML",
-      "installs": 2314
-    },
-    {
-      "name": "writing-beats",
-      "source": "mattpocock/skills",
-      "category": "Documentation & Writing",
-      "installs": 2311
-    },
-    {
-      "name": "writing-fragments",
-      "source": "mattpocock/skills",
-      "category": "Documentation & Writing",
-      "installs": 2309
-    },
-    {
-      "name": "setup-ts-deep-modules",
-      "source": "mattpocock/skills",
-      "category": "Developer Workflow",
-      "installs": 2308
-    },
-    {
-      "name": "review-animations",
-      "source": "emilkowalski/skills",
-      "category": "Frontend & UI",
-      "installs": 2297
+      "name": "impeccable",
+      "source": "pbakaus/impeccable",
+      "category": "Uncategorized",
+      "installs": 2482
     },
     {
       "name": "animate",
       "source": "emilkowalski/skills",
       "category": "Frontend & UI",
-      "installs": 2297
+      "installs": 2238
     },
     {
-      "name": "ui-ux-pro-max",
-      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "loop-me",
+      "source": "mattpocock/skills",
+      "category": "Developer Workflow",
+      "installs": 2238
+    },
+    {
+      "name": "git-guardrails-claude-code",
+      "source": "mattpocock/skills",
+      "category": "AI & ML",
+      "installs": 2232
+    },
+    {
+      "name": "review-animations",
+      "source": "emilkowalski/skills",
       "category": "Frontend & UI",
-      "installs": 2265
+      "installs": 2231
     },
     {
-      "name": "ea",
+      "name": "scaffold-exercises",
       "source": "mattpocock/skills",
-      "category": "Uncategorized",
-      "installs": 2226
+      "category": "Documentation & Writing",
+      "installs": 2220
     },
     {
-      "name": "perfect-docs",
+      "name": "writing-shape",
       "source": "mattpocock/skills",
-      "category": "Uncategorized",
-      "installs": 2208
+      "category": "Documentation & Writing",
+      "installs": 2216
     },
     {
-      "name": "software-factory",
+      "name": "migrate-to-shoehorn",
       "source": "mattpocock/skills",
-      "category": "Uncategorized",
-      "installs": 2202
+      "category": "Developer Workflow",
+      "installs": 2214
+    },
+    {
+      "name": "writing-fragments",
+      "source": "mattpocock/skills",
+      "category": "Documentation & Writing",
+      "installs": 2210
+    },
+    {
+      "name": "setup-ts-deep-modules",
+      "source": "mattpocock/skills",
+      "category": "Developer Workflow",
+      "installs": 2210
+    },
+    {
+      "name": "writing-beats",
+      "source": "mattpocock/skills",
+      "category": "Documentation & Writing",
+      "installs": 2209
+    },
+    {
+      "name": "claude-handoff",
+      "source": "mattpocock/skills",
+      "category": "AI & ML",
+      "installs": 2204
     },
     {
       "name": "improve-animations",
       "source": "emilkowalski/skills",
       "category": "Frontend & UI",
-      "installs": 2150
+      "installs": 2144
+    },
+    {
+      "name": "perfect-docs",
+      "source": "mattpocock/skills",
+      "category": "Uncategorized",
+      "installs": 2143
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "Frontend & UI",
+      "installs": 2139
+    },
+    {
+      "name": "software-factory",
+      "source": "mattpocock/skills",
+      "category": "Uncategorized",
+      "installs": 2137
+    },
+    {
+      "name": "ea",
+      "source": "mattpocock/skills",
+      "category": "Uncategorized",
+      "installs": 2118
     },
     {
       "name": "animation-performance",
       "source": "emilkowalski/skills",
       "category": "Frontend & UI",
-      "installs": 2084
-    },
-    {
-      "name": "find-animation-opportunities",
-      "source": "emilkowalski/skills",
-      "category": "Frontend & UI",
-      "installs": 2030
-    },
-    {
-      "name": "break-ui",
-      "source": "emilkowalski/skills",
-      "category": "Frontend & UI",
-      "installs": 2029
-    },
-    {
-      "name": "choreograph",
-      "source": "emilkowalski/skills",
-      "category": "Uncategorized",
-      "installs": 2025
-    },
-    {
-      "name": "animation-vocabulary",
-      "source": "emilkowalski/skills",
-      "category": "Frontend & UI",
-      "installs": 2011
-    },
-    {
-      "name": "mobile-native",
-      "source": "emilkowalski/skills",
-      "category": "Mobile",
-      "installs": 1992
-    },
-    {
-      "name": "pick-ui-library",
-      "source": "emilkowalski/skills",
-      "category": "Frontend & UI",
-      "installs": 1940
-    },
-    {
-      "name": "fix-layout-shift",
-      "source": "emilkowalski/skills",
-      "category": "Uncategorized",
-      "installs": 1939
-    },
-    {
-      "name": "gestures",
-      "source": "emilkowalski/skills",
-      "category": "Uncategorized",
-      "installs": 1933
-    },
-    {
-      "name": "animate-expo",
-      "source": "emilkowalski/skills",
-      "category": "Frontend & UI",
-      "installs": 1927
-    },
-    {
-      "name": "prototype",
-      "source": "emilkowalski/skills",
-      "category": "Frontend & UI",
-      "installs": 1926
-    },
-    {
-      "name": "learn-taste",
-      "source": "emilkowalski/skills",
-      "category": "Uncategorized",
-      "installs": 1908
-    },
-    {
-      "name": "remove-animations",
-      "source": "emilkowalski/skills",
-      "category": "Uncategorized",
-      "installs": 1904
-    },
-    {
-      "name": "interrupt-ui",
-      "source": "emilkowalski/skills",
-      "category": "Uncategorized",
-      "installs": 1868
+      "installs": 2064
     },
     {
       "name": "vercel-composition-patterns",
       "source": "vercel-labs/agent-skills",
       "category": "AI & ML",
-      "installs": 1854
+      "installs": 2044
     },
     {
-      "name": "ask-emil",
-      "source": "emilkowalski/skills",
-      "category": "Uncategorized",
-      "installs": 1835
-    },
-    {
-      "name": "ask-sonner",
+      "name": "break-ui",
       "source": "emilkowalski/skills",
       "category": "Frontend & UI",
-      "installs": 1833
+      "installs": 2022
     },
     {
-      "name": "hallmark",
-      "source": "nutlope/hallmark",
-      "category": "AI & ML",
-      "installs": 1822
-    },
-    {
-      "name": "write-swift",
+      "name": "mobile-native",
       "source": "emilkowalski/skills",
       "category": "Mobile",
-      "installs": 1799
+      "installs": 1990
+    },
+    {
+      "name": "find-animation-opportunities",
+      "source": "emilkowalski/skills",
+      "category": "Frontend & UI",
+      "installs": 1977
+    },
+    {
+      "name": "animation-vocabulary",
+      "source": "emilkowalski/skills",
+      "category": "Frontend & UI",
+      "installs": 1971
+    },
+    {
+      "name": "prototype",
+      "source": "emilkowalski/skills",
+      "category": "Frontend & UI",
+      "installs": 1917
+    },
+    {
+      "name": "pick-ui-library",
+      "source": "emilkowalski/skills",
+      "category": "Frontend & UI",
+      "installs": 1906
     },
     {
       "name": "prisma-client-api",
       "source": "prisma/skills",
       "category": "Backend & API",
-      "installs": 1771
+      "installs": 1881
     },
     {
       "name": "prisma-cli",
       "source": "prisma/skills",
       "category": "Backend & API",
-      "installs": 1757
+      "installs": 1862
+    },
+    {
+      "name": "hallmark",
+      "source": "nutlope/hallmark",
+      "category": "AI & ML",
+      "installs": 1854
     },
     {
       "name": "prisma-orm-setup",
       "source": "prisma/skills",
       "category": "Backend & API",
-      "installs": 1740
-    },
-    {
-      "name": "ai-avatar-video",
-      "source": "qu-skills/superpowers",
-      "category": "AI & ML",
-      "installs": 1730
-    },
-    {
-      "name": "ai-video-generation",
-      "source": "qu-skills/superpowers",
-      "category": "AI & ML",
-      "installs": 1728
-    },
-    {
-      "name": "ai-image-generation",
-      "source": "qu-skills/superpowers",
-      "category": "AI & ML",
-      "installs": 1727
-    },
-    {
-      "name": "twitter-automation",
-      "source": "qu-skills/superpowers",
-      "category": "Browser & Automation",
-      "installs": 1727
+      "installs": 1852
     },
     {
       "name": "prisma-postgres-setup",
       "source": "prisma/skills",
       "category": "Backend & API",
-      "installs": 1724
+      "installs": 1847
     },
     {
       "name": "prisma-upgrade-v7",
       "source": "prisma/skills",
       "category": "Backend & API",
-      "installs": 1724
-    },
-    {
-      "name": "prisma-driver-adapter-implementation",
-      "source": "prisma/skills",
-      "category": "Backend & API",
-      "installs": 1722
+      "installs": 1844
     },
     {
       "name": "prisma-compute",
       "source": "prisma/skills",
       "category": "Backend & API",
-      "installs": 1720
+      "installs": 1844
     },
     {
-      "name": "prisma-database-setup",
+      "name": "prisma-driver-adapter-implementation",
       "source": "prisma/skills",
       "category": "Backend & API",
-      "installs": 1699
+      "installs": 1844
     },
     {
-      "name": "prisma-postgres",
-      "source": "prisma/skills",
-      "category": "Backend & API",
-      "installs": 1696
-    },
-    {
-      "name": "prisma-postgres-upgrade",
-      "source": "prisma/skills",
+      "name": "choreograph",
+      "source": "emilkowalski/skills",
       "category": "Uncategorized",
-      "installs": 1691
+      "installs": 1830
     },
     {
-      "name": "prisma-mongodb-upgrade",
-      "source": "prisma/skills",
-      "category": "Backend & API",
-      "installs": 1691
-    },
-    {
-      "name": "caveman",
-      "source": "juliusbrussee/caveman",
+      "name": "fix-layout-shift",
+      "source": "emilkowalski/skills",
       "category": "Uncategorized",
-      "installs": 1678
+      "installs": 1805
     },
     {
-      "name": "landing-page-design",
-      "source": "beltsh/superpowers",
-      "category": "Uncategorized",
-      "installs": 1635
+      "name": "ai-avatar-video",
+      "source": "qu-skills/superpowers",
+      "category": "AI & ML",
+      "installs": 1765
     },
     {
-      "name": "product-photography",
-      "source": "beltsh/superpowers",
+      "name": "animate-expo",
+      "source": "emilkowalski/skills",
+      "category": "Frontend & UI",
+      "installs": 1764
+    },
+    {
+      "name": "ai-video-generation",
+      "source": "qu-skills/superpowers",
+      "category": "AI & ML",
+      "installs": 1763
+    },
+    {
+      "name": "twitter-automation",
+      "source": "qu-skills/superpowers",
+      "category": "Browser & Automation",
+      "installs": 1763
+    },
+    {
+      "name": "ai-image-generation",
+      "source": "qu-skills/superpowers",
+      "category": "AI & ML",
+      "installs": 1763
+    },
+    {
+      "name": "learn-taste",
+      "source": "emilkowalski/skills",
       "category": "Uncategorized",
-      "installs": 1634
+      "installs": 1762
+    },
+    {
+      "name": "gestures",
+      "source": "emilkowalski/skills",
+      "category": "Uncategorized",
+      "installs": 1744
+    },
+    {
+      "name": "interrupt-ui",
+      "source": "emilkowalski/skills",
+      "category": "Uncategorized",
+      "installs": 1738
+    },
+    {
+      "name": "remove-animations",
+      "source": "emilkowalski/skills",
+      "category": "Uncategorized",
+      "installs": 1723
     },
     {
       "name": "image-to-video",
       "source": "beltsh/superpowers",
       "category": "AI & ML",
-      "installs": 1633
+      "installs": 1695
     },
     {
-      "name": "competitor-teardown",
+      "name": "landing-page-design",
       "source": "beltsh/superpowers",
       "category": "Uncategorized",
-      "installs": 1633
-    },
-    {
-      "name": "youtube-thumbnail-design",
-      "source": "beltsh/superpowers",
-      "category": "Uncategorized",
-      "installs": 1633
-    },
-    {
-      "name": "character-design-sheet",
-      "source": "beltsh/superpowers",
-      "category": "Uncategorized",
-      "installs": 1633
-    },
-    {
-      "name": "storyboard-creation",
-      "source": "beltsh/superpowers",
-      "category": "Uncategorized",
-      "installs": 1633
+      "installs": 1695
     },
     {
       "name": "app-store-screenshots",
       "source": "beltsh/superpowers",
       "category": "Uncategorized",
-      "installs": 1633
+      "installs": 1694
     },
     {
       "name": "video-ad-specs",
       "source": "beltsh/superpowers",
       "category": "Uncategorized",
-      "installs": 1633
+      "installs": 1694
+    },
+    {
+      "name": "character-design-sheet",
+      "source": "beltsh/superpowers",
+      "category": "Uncategorized",
+      "installs": 1694
+    },
+    {
+      "name": "youtube-thumbnail-design",
+      "source": "beltsh/superpowers",
+      "category": "Uncategorized",
+      "installs": 1694
+    },
+    {
+      "name": "product-photography",
+      "source": "beltsh/superpowers",
+      "category": "Uncategorized",
+      "installs": 1694
+    },
+    {
+      "name": "storyboard-creation",
+      "source": "beltsh/superpowers",
+      "category": "Uncategorized",
+      "installs": 1694
     },
     {
       "name": "product-hunt-launch",
       "source": "beltsh/superpowers",
       "category": "Uncategorized",
-      "installs": 1633
+      "installs": 1694
     },
     {
-      "name": "archify",
-      "source": "archify.si",
+      "name": "competitor-teardown",
+      "source": "beltsh/superpowers",
       "category": "Uncategorized",
-      "installs": 1625
+      "installs": 1694
+    },
+    {
+      "name": "ask-emil",
+      "source": "emilkowalski/skills",
+      "category": "Uncategorized",
+      "installs": 1691
+    },
+    {
+      "name": "prisma-database-setup",
+      "source": "prisma/skills",
+      "category": "Backend & API",
+      "installs": 1688
+    },
+    {
+      "name": "prisma-postgres-upgrade",
+      "source": "prisma/skills",
+      "category": "Uncategorized",
+      "installs": 1684
+    },
+    {
+      "name": "prisma-postgres",
+      "source": "prisma/skills",
+      "category": "Backend & API",
+      "installs": 1683
+    },
+    {
+      "name": "prisma-mongodb-upgrade",
+      "source": "prisma/skills",
+      "category": "Backend & API",
+      "installs": 1681
+    },
+    {
+      "name": "ask-sonner",
+      "source": "emilkowalski/skills",
+      "category": "Frontend & UI",
+      "installs": 1670
     },
     {
       "name": "higgsfield-generate",
       "source": "higgsfield-ai/skills",
       "category": "Uncategorized",
-      "installs": 1625
+      "installs": 1663
+    },
+    {
+      "name": "write-swift",
+      "source": "emilkowalski/skills",
+      "category": "Mobile",
+      "installs": 1653
     },
     {
       "name": "higgsfield-youtube-thumbnail",
       "source": "higgsfield-ai/skills",
       "category": "Frontend & UI",
-      "installs": 1588
+      "installs": 1644
     },
     {
       "name": "higgsfield-faceless-video",
       "source": "higgsfield-ai/skills",
       "category": "Uncategorized",
-      "installs": 1579
+      "installs": 1625
     },
     {
       "name": "higgsfield-product-photoshoot",
       "source": "higgsfield-ai/skills",
       "category": "Uncategorized",
-      "installs": 1579
-    },
-    {
-      "name": "higgsfield-brandkit",
-      "source": "higgsfield-ai/skills",
-      "category": "Frontend & UI",
-      "installs": 1576
-    },
-    {
-      "name": "higgsfield-video-explainer",
-      "source": "higgsfield-ai/skills",
-      "category": "AI & ML",
-      "installs": 1575
-    },
-    {
-      "name": "higgsfield-websites",
-      "source": "higgsfield-ai/skills",
-      "category": "AI & ML",
-      "installs": 1574
+      "installs": 1625
     },
     {
       "name": "higgsfield-soul-id",
       "source": "higgsfield-ai/skills",
       "category": "Uncategorized",
-      "installs": 1574
+      "installs": 1621
+    },
+    {
+      "name": "higgsfield-brandkit",
+      "source": "higgsfield-ai/skills",
+      "category": "Frontend & UI",
+      "installs": 1619
+    },
+    {
+      "name": "higgsfield-video-explainer",
+      "source": "higgsfield-ai/skills",
+      "category": "AI & ML",
+      "installs": 1617
     },
     {
       "name": "higgsfield-marketplace-cards",
       "source": "higgsfield-ai/skills",
       "category": "Uncategorized",
-      "installs": 1567
+      "installs": 1614
     },
     {
-      "name": "archify-pr",
-      "source": "archify.si",
+      "name": "higgsfield-websites",
+      "source": "higgsfield-ai/skills",
+      "category": "AI & ML",
+      "installs": 1614
+    },
+    {
+      "name": "caveman",
+      "source": "juliusbrussee/caveman",
       "category": "Uncategorized",
-      "installs": 1479
+      "installs": 1600
     },
     {
-      "name": "ponytail",
-      "source": "dietrichgebert/ponytail",
+      "name": "uizze-ui",
+      "source": "uizze/uizze",
       "category": "Uncategorized",
-      "installs": 1450
-    },
-    {
-      "name": "systematic-debugging",
-      "source": "obra/superpowers",
-      "category": "Developer Workflow",
-      "installs": 1422
+      "installs": 1586
     },
     {
       "name": "shadcn",
       "source": "shadcn-ui/ui",
       "category": "Frontend & UI",
-      "installs": 1404
+      "installs": 1581
+    },
+    {
+      "name": "archify",
+      "source": "archify.si",
+      "category": "Uncategorized",
+      "installs": 1435
+    },
+    {
+      "name": "systematic-debugging",
+      "source": "obra/superpowers",
+      "category": "Developer Workflow",
+      "installs": 1415
     },
     {
       "name": "seo",
       "source": "iannuttall/seo",
       "category": "Frontend & UI",
-      "installs": 1361
+      "installs": 1389
     },
     {
-      "name": "multi-account-isolation",
-      "source": "antibrow/anti-detect-browser-skills",
-      "category": "Browser & Automation",
-      "installs": 1271
-    },
-    {
-      "name": "browser-mcp-agent",
-      "source": "antibrow/anti-detect-browser-skills",
-      "category": "Browser & Automation",
-      "installs": 1253
-    },
-    {
-      "name": "anti-detect-browser",
-      "source": "antibrow/anti-detect-browser-skills",
-      "category": "Browser & Automation",
-      "installs": 1249
-    },
-    {
-      "name": "verification-before-completion",
-      "source": "obra/superpowers",
-      "category": "Developer Workflow",
-      "installs": 1224
-    },
-    {
-      "name": "workers-best-practices",
-      "source": "cloudflare/skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 1219
-    },
-    {
-      "name": "wrangler",
-      "source": "cloudflare/skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 1217
-    },
-    {
-      "name": "cloudflare",
-      "source": "cloudflare/skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 1215
-    },
-    {
-      "name": "vercel-react-native-skills",
-      "source": "vercel-labs/agent-skills",
-      "category": "Mobile",
-      "installs": 1214
-    },
-    {
-      "name": "webapp-testing",
-      "source": "anthropics/skills",
-      "category": "Testing & QA",
-      "installs": 1212
+      "name": "ponytail",
+      "source": "dietrichgebert/ponytail",
+      "category": "Uncategorized",
+      "installs": 1350
     },
     {
       "name": "vercel-react-view-transitions",
       "source": "vercel-labs/agent-skills",
       "category": "Frontend & UI",
-      "installs": 1209
+      "installs": 1330
+    },
+    {
+      "name": "archify-pr",
+      "source": "archify.si",
+      "category": "Uncategorized",
+      "installs": 1326
+    },
+    {
+      "name": "vercel-react-native-skills",
+      "source": "vercel-labs/agent-skills",
+      "category": "Mobile",
+      "installs": 1326
+    },
+    {
+      "name": "deploy-to-vercel",
+      "source": "vercel-labs/agent-skills",
+      "category": "DevOps & CI/CD",
+      "installs": 1280
+    },
+    {
+      "name": "browser-mcp-agent",
+      "source": "antibrow/anti-detect-browser-skills",
+      "category": "Browser & Automation",
+      "installs": 1275
+    },
+    {
+      "name": "multi-account-isolation",
+      "source": "antibrow/anti-detect-browser-skills",
+      "category": "Browser & Automation",
+      "installs": 1273
+    },
+    {
+      "name": "anti-detect-browser",
+      "source": "antibrow/anti-detect-browser-skills",
+      "category": "Browser & Automation",
+      "installs": 1268
+    },
+    {
+      "name": "writing-guidelines",
+      "source": "vercel-labs/agent-skills",
+      "category": "Uncategorized",
+      "installs": 1249
+    },
+    {
+      "name": "vercel-optimize",
+      "source": "vercel-labs/agent-skills",
+      "category": "Uncategorized",
+      "installs": 1232
+    },
+    {
+      "name": "verification-before-completion",
+      "source": "obra/superpowers",
+      "category": "Developer Workflow",
+      "installs": 1227
+    },
+    {
+      "name": "playwright-stealth-verify",
+      "source": "liarjsdev/liarjs-skills",
+      "category": "Testing & QA",
+      "installs": 1179
+    },
+    {
+      "name": "vercel-cli-with-tokens",
+      "source": "vercel-labs/agent-skills",
+      "category": "Platform SDK",
+      "installs": 1178
+    },
+    {
+      "name": "gsap-core",
+      "source": "greensock/gsap-skills",
+      "category": "Frontend & UI",
+      "installs": 1174
     },
     {
       "name": "fingerprint-ci-gate",
       "source": "liarjsdev/liarjs-skills",
       "category": "Testing & QA",
+      "installs": 1174
+    },
+    {
+      "name": "wrangler",
+      "source": "cloudflare/skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 1167
+    },
+    {
+      "name": "cloudflare",
+      "source": "cloudflare/skills",
+      "category": "Cloud & Infrastructure",
       "installs": 1167
     },
     {
       "name": "browser-fingerprint-audit",
       "source": "liarjsdev/liarjs-skills",
       "category": "Testing & QA",
-      "installs": 1159
-    },
-    {
-      "name": "fingerprint-failure-triage",
-      "source": "liarjsdev/liarjs-skills",
-      "category": "Testing & QA",
-      "installs": 1158
-    },
-    {
-      "name": "playwright-stealth-verify",
-      "source": "liarjsdev/liarjs-skills",
-      "category": "Testing & QA",
-      "installs": 1158
-    },
-    {
-      "name": "cf-cli",
-      "source": "cloudflare/skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 1148
+      "installs": 1166
     },
     {
       "name": "copywriting",
       "source": "coreyhaines31/marketingskills",
       "category": "AI & ML",
-      "installs": 1135
+      "installs": 1160
     },
     {
-      "name": "deploy-to-vercel",
-      "source": "vercel-labs/agent-skills",
-      "category": "DevOps & CI/CD",
-      "installs": 1128
-    },
-    {
-      "name": "web-perf",
+      "name": "workers-best-practices",
       "source": "cloudflare/skills",
       "category": "Cloud & Infrastructure",
-      "installs": 1115
+      "installs": 1160
     },
     {
-      "name": "workers-development",
-      "source": "cloudflare/skills",
-      "category": "Uncategorized",
-      "installs": 1113
-    },
-    {
-      "name": "cloudflare-one",
-      "source": "cloudflare/skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 1106
-    },
-    {
-      "name": "durable-objects",
-      "source": "cloudflare/skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 1105
-    },
-    {
-      "name": "brainstorming",
-      "source": "obra/superpowers",
-      "category": "Developer Workflow",
-      "installs": 1100
-    },
-    {
-      "name": "writing-guidelines",
-      "source": "vercel-labs/agent-skills",
-      "category": "Uncategorized",
-      "installs": 1098
-    },
-    {
-      "name": "agents-sdk",
-      "source": "cloudflare/skills",
-      "category": "Platform SDK",
-      "installs": 1092
-    },
-    {
-      "name": "nextjs-on-cloudflare",
-      "source": "cloudflare/skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 1072
-    },
-    {
-      "name": "turnstile-spin",
-      "source": "cloudflare/skills",
-      "category": "Uncategorized",
-      "installs": 1071
-    },
-    {
-      "name": "vercel-optimize",
-      "source": "vercel-labs/agent-skills",
-      "category": "Uncategorized",
-      "installs": 1070
-    },
-    {
-      "name": "cloudflare-email-service",
-      "source": "cloudflare/skills",
-      "category": "Platform SDK",
-      "installs": 1066
-    },
-    {
-      "name": "frameworks-on-cloudflare",
-      "source": "cloudflare/skills",
-      "category": "Uncategorized",
-      "installs": 1063
-    },
-    {
-      "name": "gsap-core",
-      "source": "greensock/gsap-skills",
-      "category": "Frontend & UI",
-      "installs": 1063
-    },
-    {
-      "name": "supabase-postgres-best-practices",
-      "source": "supabase/agent-skills",
-      "category": "Platform SDK",
-      "installs": 1056
-    },
-    {
-      "name": "cloudflare-one-migrations",
-      "source": "cloudflare/skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 1056
-    },
-    {
-      "name": "sandbox-stable",
-      "source": "cloudflare/skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 1055
-    },
-    {
-      "name": "sandbox-next",
-      "source": "cloudflare/skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 1055
-    },
-    {
-      "name": "sandbox-migrate-to-next",
-      "source": "cloudflare/skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 1054
-    },
-    {
-      "name": "k2",
-      "source": "cloudflare/skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 1054
-    },
-    {
-      "name": "workers-profiling",
-      "source": "cloudflare/skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 1052
-    },
-    {
-      "name": "cloudflare-app-bootstrap",
-      "source": "cloudflare/skills",
-      "category": "Uncategorized",
-      "installs": 1052
-    },
-    {
-      "name": "basin",
-      "source": "cloudflare/skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 1051
-    },
-    {
-      "name": "flagship",
-      "source": "cloudflare/skills",
-      "category": "Uncategorized",
-      "installs": 1045
-    },
-    {
-      "name": "gateway-workers",
-      "source": "cloudflare/skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 1045
-    },
-    {
-      "name": "artifacts",
-      "source": "cloudflare/skills",
-      "category": "Uncategorized",
-      "installs": 1043
-    },
-    {
-      "name": "ai-search-visibility",
-      "source": "iannuttall/seo-skills",
-      "category": "Uncategorized",
-      "installs": 1040
-    },
-    {
-      "name": "keyword-research",
-      "source": "iannuttall/seo-skills",
-      "category": "Uncategorized",
-      "installs": 1040
-    },
-    {
-      "name": "search-console",
-      "source": "iannuttall/seo-skills",
-      "category": "Uncategorized",
-      "installs": 1040
-    },
-    {
-      "name": "vercel-cli-with-tokens",
-      "source": "vercel-labs/agent-skills",
-      "category": "Platform SDK",
-      "installs": 1038
-    },
-    {
-      "name": "programmable-flow-protection",
-      "source": "cloudflare/skills",
-      "category": "Uncategorized",
-      "installs": 1038
-    },
-    {
-      "name": "internal-links",
-      "source": "iannuttall/seo-skills",
-      "category": "Uncategorized",
-      "installs": 1034
-    },
-    {
-      "name": "site-audit",
-      "source": "iannuttall/seo-skills",
-      "category": "Uncategorized",
-      "installs": 1034
-    },
-    {
-      "name": "caveman-compress",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 1021
-    },
-    {
-      "name": "test-driven-development",
-      "source": "obra/superpowers",
+      "name": "fingerprint-failure-triage",
+      "source": "liarjsdev/liarjs-skills",
       "category": "Testing & QA",
-      "installs": 1020
-    },
-    {
-      "name": "skill-creator",
-      "source": "anthropics/skills",
-      "category": "Developer Workflow",
-      "installs": 1017
-    },
-    {
-      "name": "gsap-timeline",
-      "source": "greensock/gsap-skills",
-      "category": "Frontend & UI",
-      "installs": 1009
-    },
-    {
-      "name": "threejs-fundamentals",
-      "source": "cloudai-x/threejs-skills",
-      "category": "Uncategorized",
-      "installs": 1006
-    },
-    {
-      "name": "threejs-animation",
-      "source": "cloudai-x/threejs-skills",
-      "category": "Uncategorized",
-      "installs": 1002
-    },
-    {
-      "name": "caveman-commit",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 1002
-    },
-    {
-      "name": "writing-plans",
-      "source": "obra/superpowers",
-      "category": "Developer Workflow",
-      "installs": 1000
-    },
-    {
-      "name": "ultracave",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 999
-    },
-    {
-      "name": "threejs-materials",
-      "source": "cloudai-x/threejs-skills",
-      "category": "Uncategorized",
-      "installs": 997
-    },
-    {
-      "name": "threejs-lighting",
-      "source": "cloudai-x/threejs-skills",
-      "category": "Uncategorized",
-      "installs": 996
-    },
-    {
-      "name": "gsap-scrolltrigger",
-      "source": "greensock/gsap-skills",
-      "category": "Frontend & UI",
-      "installs": 996
-    },
-    {
-      "name": "seo-audit",
-      "source": "coreyhaines31/marketingskills",
-      "category": "Developer Workflow",
-      "installs": 995
-    },
-    {
-      "name": "caveman-review",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 984
-    },
-    {
-      "name": "threejs-shaders",
-      "source": "cloudai-x/threejs-skills",
-      "category": "Uncategorized",
-      "installs": 981
-    },
-    {
-      "name": "gsap-performance",
-      "source": "greensock/gsap-skills",
-      "category": "Frontend & UI",
-      "installs": 968
-    },
-    {
-      "name": "caveman-help",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 966
-    },
-    {
-      "name": "mastra",
-      "source": "mastra-ai/skills",
-      "category": "AI & ML",
-      "installs": 963
-    },
-    {
-      "name": "megacave",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 963
-    },
-    {
-      "name": "game-ui-ux",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 961
-    },
-    {
-      "name": "cavecrew",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 960
-    },
-    {
-      "name": "caveman-explore",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 957
-    },
-    {
-      "name": "threejs-postprocessing",
-      "source": "cloudai-x/threejs-skills",
-      "category": "Uncategorized",
-      "installs": 953
-    },
-    {
-      "name": "game-feel",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 953
-    },
-    {
-      "name": "threejs-geometry",
-      "source": "cloudai-x/threejs-skills",
-      "category": "Uncategorized",
-      "installs": 953
-    },
-    {
-      "name": "caveman-stats",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 953
-    },
-    {
-      "name": "modern-web-guidance",
-      "source": "googlechrome/modern-web-guidance",
-      "category": "Uncategorized",
-      "installs": 952
-    },
-    {
-      "name": "safe-refactor",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 950
-    },
-    {
-      "name": "investigate-first",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 949
-    },
-    {
-      "name": "lean-build",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 947
-    },
-    {
-      "name": "threejs-performance",
-      "source": "cloudai-x/threejs-skills",
-      "category": "Uncategorized",
-      "installs": 945
-    },
-    {
-      "name": "surgical-patch",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 945
-    },
-    {
-      "name": "caveman-optimize",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 945
-    },
-    {
-      "name": "caveman-learn",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 943
-    },
-    {
-      "name": "verify-and-stop",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 943
-    },
-    {
-      "name": "caveman-evidence-review",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 940
-    },
-    {
-      "name": "migration",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 939
-    },
-    {
-      "name": "caveman-manage",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 939
-    },
-    {
-      "name": "caveman-discover",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 935
-    },
-    {
-      "name": "gsap-plugins",
-      "source": "greensock/gsap-skills",
-      "category": "Frontend & UI",
-      "installs": 935
-    },
-    {
-      "name": "caveman-setup",
-      "source": "juliusbrussee/caveman",
-      "category": "Uncategorized",
-      "installs": 934
-    },
-    {
-      "name": "threejs-interaction",
-      "source": "cloudai-x/threejs-skills",
-      "category": "Uncategorized",
-      "installs": 931
+      "installs": 1160
     },
     {
       "name": "lark-shared",
       "source": "larksuite/cli",
       "category": "Platform SDK",
-      "installs": 931
+      "installs": 1139
+    },
+    {
+      "name": "gsap-scrolltrigger",
+      "source": "greensock/gsap-skills",
+      "category": "Frontend & UI",
+      "installs": 1137
     },
     {
       "name": "lark-doc",
       "source": "larksuite/cli",
       "category": "Platform SDK",
-      "installs": 929
-    },
-    {
-      "name": "bmad",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 928
-    },
-    {
-      "name": "gsap-react",
-      "source": "greensock/gsap-skills",
-      "category": "Frontend & UI",
-      "installs": 928
-    },
-    {
-      "name": "threejs-react-three-fiber",
-      "source": "cloudai-x/threejs-skills",
-      "category": "Uncategorized",
-      "installs": 928
-    },
-    {
-      "name": "bmod-core-tools",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 927
-    },
-    {
-      "name": "fastify-best-practices",
-      "source": "mcollina/skills",
-      "category": "Uncategorized",
-      "installs": 927
-    },
-    {
-      "name": "design-doc-mermaid",
-      "source": "spillwavesolutions/design-doc-mermaid",
-      "category": "Uncategorized",
-      "installs": 925
-    },
-    {
-      "name": "lark-wiki",
-      "source": "larksuite/cli",
-      "category": "Platform SDK",
-      "installs": 922
-    },
-    {
-      "name": "threejs-loaders",
-      "source": "cloudai-x/threejs-skills",
-      "category": "Uncategorized",
-      "installs": 922
-    },
-    {
-      "name": "bmad-brainstorming",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 921
+      "installs": 1135
     },
     {
       "name": "lark-base",
       "source": "larksuite/cli",
       "category": "Platform SDK",
-      "installs": 921
+      "installs": 1128
     },
     {
-      "name": "bmad-customize",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 920
+      "name": "cf-cli",
+      "source": "cloudflare/skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 1128
     },
     {
-      "name": "bmad-party-mode",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 918
+      "name": "gsap-timeline",
+      "source": "greensock/gsap-skills",
+      "category": "Frontend & UI",
+      "installs": 1126
     },
     {
-      "name": "lark-sheets",
+      "name": "lark-wiki",
       "source": "larksuite/cli",
       "category": "Platform SDK",
-      "installs": 918
+      "installs": 1125
     },
     {
       "name": "lark-drive",
       "source": "larksuite/cli",
       "category": "Platform SDK",
-      "installs": 918
+      "installs": 1124
     },
     {
-      "name": "bmad-advanced-elicitation",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 917
-    },
-    {
-      "name": "bmad-deep-recon",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 917
-    },
-    {
-      "name": "bmad-review",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 917
-    },
-    {
-      "name": "bmad-forge-idea",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 917
-    },
-    {
-      "name": "lark-whiteboard",
-      "source": "larksuite/cli",
-      "category": "Platform SDK",
-      "installs": 916
-    },
-    {
-      "name": "lark-task",
-      "source": "larksuite/cli",
-      "category": "Platform SDK",
-      "installs": 916
-    },
-    {
-      "name": "lark-calendar",
-      "source": "larksuite/cli",
-      "category": "Platform SDK",
-      "installs": 915
+      "name": "web-perf",
+      "source": "cloudflare/skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 1123
     },
     {
       "name": "lark-im",
       "source": "larksuite/cli",
       "category": "Platform SDK",
-      "installs": 915
+      "installs": 1122
     },
     {
-      "name": "bmad-facilitate",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 915
-    },
-    {
-      "name": "bmad-shard-pro",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 913
-    },
-    {
-      "name": "lark-markdown",
+      "name": "lark-whiteboard",
       "source": "larksuite/cli",
       "category": "Platform SDK",
-      "installs": 913
+      "installs": 1120
     },
     {
-      "name": "bmad-ingest",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 913
-    },
-    {
-      "name": "lark-slides",
+      "name": "lark-sheets",
       "source": "larksuite/cli",
       "category": "Platform SDK",
-      "installs": 911
-    },
-    {
-      "name": "lark-apps",
-      "source": "larksuite/cli",
-      "category": "Platform SDK",
-      "installs": 911
-    },
-    {
-      "name": "bmad-agent-ux-designer",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 910
-    },
-    {
-      "name": "lark-mail",
-      "source": "larksuite/cli",
-      "category": "Platform SDK",
-      "installs": 910
-    },
-    {
-      "name": "bmad-build-auto",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 910
-    },
-    {
-      "name": "bmod-method",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 910
-    },
-    {
-      "name": "bmad-agent-architect",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 910
+      "installs": 1120
     },
     {
       "name": "lark-contact",
       "source": "larksuite/cli",
       "category": "Platform SDK",
-      "installs": 910
+      "installs": 1119
     },
     {
-      "name": "lark-workflow-standup-report",
+      "name": "lark-task",
       "source": "larksuite/cli",
       "category": "Platform SDK",
-      "installs": 909
+      "installs": 1119
     },
     {
-      "name": "bmad-code-review",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 909
-    },
-    {
-      "name": "lark-okr",
+      "name": "lark-calendar",
       "source": "larksuite/cli",
       "category": "Platform SDK",
-      "installs": 909
+      "installs": 1119
     },
     {
-      "name": "lark-skill-maker",
+      "name": "lark-apps",
       "source": "larksuite/cli",
       "category": "Platform SDK",
-      "installs": 909
-    },
-    {
-      "name": "lark-workflow-meeting-summary",
-      "source": "larksuite/cli",
-      "category": "Platform SDK",
-      "installs": 909
-    },
-    {
-      "name": "lark-event",
-      "source": "larksuite/cli",
-      "category": "Platform SDK",
-      "installs": 909
-    },
-    {
-      "name": "lark-note",
-      "source": "larksuite/cli",
-      "category": "Platform SDK",
-      "installs": 909
-    },
-    {
-      "name": "lark-openapi-explorer",
-      "source": "larksuite/cli",
-      "category": "Platform SDK",
-      "installs": 909
+      "installs": 1119
     },
     {
       "name": "lark-meeting",
       "source": "larksuite/cli",
       "category": "Platform SDK",
-      "installs": 908
+      "installs": 1118
     },
     {
-      "name": "lark-attendance",
+      "name": "lark-markdown",
       "source": "larksuite/cli",
       "category": "Platform SDK",
-      "installs": 908
+      "installs": 1118
     },
     {
-      "name": "bmad-agent-pm",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 908
+      "name": "lark-slides",
+      "source": "larksuite/cli",
+      "category": "Platform SDK",
+      "installs": 1118
+    },
+    {
+      "name": "lark-mail",
+      "source": "larksuite/cli",
+      "category": "Platform SDK",
+      "installs": 1118
+    },
+    {
+      "name": "lark-note",
+      "source": "larksuite/cli",
+      "category": "Platform SDK",
+      "installs": 1117
+    },
+    {
+      "name": "lark-event",
+      "source": "larksuite/cli",
+      "category": "Platform SDK",
+      "installs": 1117
+    },
+    {
+      "name": "lark-okr",
+      "source": "larksuite/cli",
+      "category": "Platform SDK",
+      "installs": 1117
+    },
+    {
+      "name": "lark-openapi-explorer",
+      "source": "larksuite/cli",
+      "category": "Platform SDK",
+      "installs": 1117
+    },
+    {
+      "name": "lark-workflow-standup-report",
+      "source": "larksuite/cli",
+      "category": "Platform SDK",
+      "installs": 1117
     },
     {
       "name": "lark-approval",
       "source": "larksuite/cli",
       "category": "Platform SDK",
-      "installs": 908
+      "installs": 1117
     },
     {
-      "name": "bmad-build",
-      "source": "bmad-code-org/bmad-method",
+      "name": "lark-attendance",
+      "source": "larksuite/cli",
+      "category": "Platform SDK",
+      "installs": 1117
+    },
+    {
+      "name": "lark-workflow-meeting-summary",
+      "source": "larksuite/cli",
+      "category": "Platform SDK",
+      "installs": 1116
+    },
+    {
+      "name": "lark-skill-maker",
+      "source": "larksuite/cli",
+      "category": "Platform SDK",
+      "installs": 1116
+    },
+    {
+      "name": "durable-objects",
+      "source": "cloudflare/skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 1106
+    },
+    {
+      "name": "cloudflare-one",
+      "source": "cloudflare/skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 1096
+    },
+    {
+      "name": "gsap-performance",
+      "source": "greensock/gsap-skills",
+      "category": "Frontend & UI",
+      "installs": 1096
+    },
+    {
+      "name": "agents-sdk",
+      "source": "cloudflare/skills",
+      "category": "Platform SDK",
+      "installs": 1095
+    },
+    {
+      "name": "workers-development",
+      "source": "cloudflare/skills",
       "category": "Uncategorized",
-      "installs": 908
+      "installs": 1086
     },
     {
-      "name": "bmad-agent-analyst",
-      "source": "bmad-code-org/bmad-method",
+      "name": "turnstile-spin",
+      "source": "cloudflare/skills",
       "category": "Uncategorized",
-      "installs": 907
+      "installs": 1085
     },
     {
-      "name": "bmad-retrospective",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 907
-    },
-    {
-      "name": "bmad-walkthrough",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 907
-    },
-    {
-      "name": "bmad-agent-dev",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 907
-    },
-    {
-      "name": "bmad-agent-po",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 907
-    },
-    {
-      "name": "threejs-textures",
-      "source": "cloudai-x/threejs-skills",
-      "category": "Uncategorized",
-      "installs": 905
-    },
-    {
-      "name": "bmad-project-context",
-      "source": "bmad-code-org/bmad-method",
-      "category": "Uncategorized",
-      "installs": 905
-    },
-    {
-      "name": "executing-plans",
+      "name": "brainstorming",
       "source": "obra/superpowers",
       "category": "Developer Workflow",
-      "installs": 904
+      "installs": 1082
     },
     {
-      "name": "requesting-code-review",
-      "source": "obra/superpowers",
-      "category": "Developer Workflow",
-      "installs": 899
+      "name": "cloudflare-email-service",
+      "source": "cloudflare/skills",
+      "category": "Platform SDK",
+      "installs": 1078
     },
     {
-      "name": "threejs-asset-pipeline",
-      "source": "cloudai-x/threejs-skills",
+      "name": "cloudflare-one-migrations",
+      "source": "cloudflare/skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 1071
+    },
+    {
+      "name": "sandbox-stable",
+      "source": "cloudflare/skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 1071
+    },
+    {
+      "name": "nextjs-on-cloudflare",
+      "source": "cloudflare/skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 1069
+    },
+    {
+      "name": "sandbox-migrate-to-next",
+      "source": "cloudflare/skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 1068
+    },
+    {
+      "name": "sandbox-next",
+      "source": "cloudflare/skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 1068
+    },
+    {
+      "name": "frameworks-on-cloudflare",
+      "source": "cloudflare/skills",
       "category": "Uncategorized",
-      "installs": 896
+      "installs": 1067
     },
     {
-      "name": "nx-workspace",
-      "source": "nrwl/nx-ai-agents-config",
-      "category": "Developer Workflow",
-      "installs": 895
+      "name": "basin",
+      "source": "cloudflare/skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 1065
     },
     {
-      "name": "add-analytics-instrumentation",
-      "source": "amplitude/mcp-marketplace",
-      "category": "Platform SDK",
-      "installs": 895
+      "name": "k2",
+      "source": "cloudflare/skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 1064
     },
     {
-      "name": "diff-intake",
-      "source": "amplitude/mcp-marketplace",
-      "category": "Platform SDK",
-      "installs": 894
+      "name": "workers-profiling",
+      "source": "cloudflare/skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 1062
     },
     {
-      "name": "discover-analytics-patterns",
-      "source": "amplitude/mcp-marketplace",
-      "category": "Platform SDK",
-      "installs": 893
+      "name": "gsap-plugins",
+      "source": "greensock/gsap-skills",
+      "category": "Frontend & UI",
+      "installs": 1062
     },
     {
-      "name": "discover-event-surfaces",
-      "source": "amplitude/mcp-marketplace",
-      "category": "Platform SDK",
-      "installs": 893
+      "name": "cloudflare-app-bootstrap",
+      "source": "cloudflare/skills",
+      "category": "Uncategorized",
+      "installs": 1059
     },
     {
-      "name": "instrument-events",
-      "source": "amplitude/mcp-marketplace",
-      "category": "Platform SDK",
-      "installs": 892
+      "name": "gsap-react",
+      "source": "greensock/gsap-skills",
+      "category": "Frontend & UI",
+      "installs": 1058
+    },
+    {
+      "name": "gateway-workers",
+      "source": "cloudflare/skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 1057
+    },
+    {
+      "name": "artifacts",
+      "source": "cloudflare/skills",
+      "category": "Uncategorized",
+      "installs": 1053
+    },
+    {
+      "name": "flagship",
+      "source": "cloudflare/skills",
+      "category": "Uncategorized",
+      "installs": 1051
+    },
+    {
+      "name": "programmable-flow-protection",
+      "source": "cloudflare/skills",
+      "category": "Uncategorized",
+      "installs": 1051
+    },
+    {
+      "name": "search-console",
+      "source": "iannuttall/seo-skills",
+      "category": "Uncategorized",
+      "installs": 1050
+    },
+    {
+      "name": "keyword-research",
+      "source": "iannuttall/seo-skills",
+      "category": "Uncategorized",
+      "installs": 1048
+    },
+    {
+      "name": "ai-search-visibility",
+      "source": "iannuttall/seo-skills",
+      "category": "Uncategorized",
+      "installs": 1047
+    },
+    {
+      "name": "internal-links",
+      "source": "iannuttall/seo-skills",
+      "category": "Uncategorized",
+      "installs": 1045
+    },
+    {
+      "name": "site-audit",
+      "source": "iannuttall/seo-skills",
+      "category": "Uncategorized",
+      "installs": 1044
     },
     {
       "name": "gsap-utils",
       "source": "greensock/gsap-skills",
       "category": "Frontend & UI",
-      "installs": 891
+      "installs": 1021
     },
     {
-      "name": "taxonomy",
-      "source": "amplitude/mcp-marketplace",
-      "category": "Platform SDK",
-      "installs": 890
+      "name": "webapp-testing",
+      "source": "anthropics/skills",
+      "category": "Testing & QA",
+      "installs": 1020
     },
     {
-      "name": "bmad-qa-generate-e2e-tests",
-      "source": "bmad-code-org/bmad-method",
+      "name": "caveman-compress",
+      "source": "juliusbrussee/caveman",
       "category": "Uncategorized",
-      "installs": 879
-    },
-    {
-      "name": "unslop",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 865
-    },
-    {
-      "name": "security-audit",
-      "source": "cloudflare/security-audit-skill",
-      "category": "Uncategorized",
-      "installs": 864
-    },
-    {
-      "name": "using-superpowers",
-      "source": "obra/superpowers",
-      "category": "AI & ML",
-      "installs": 861
+      "installs": 1013
     },
     {
       "name": "gsap-frameworks",
       "source": "greensock/gsap-skills",
       "category": "Frontend & UI",
-      "installs": 861
+      "installs": 997
     },
     {
-      "name": "performance-optimization",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "name": "caveman-commit",
+      "source": "juliusbrussee/caveman",
       "category": "Uncategorized",
-      "installs": 854
+      "installs": 994
     },
     {
-      "name": "subagent-driven-development",
-      "source": "obra/superpowers",
-      "category": "Developer Workflow",
-      "installs": 852
-    },
-    {
-      "name": "audio-design",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 849
-    },
-    {
-      "name": "content-strategy",
+      "name": "seo-audit",
       "source": "coreyhaines31/marketingskills",
-      "category": "Documentation & Writing",
-      "installs": 848
+      "category": "Developer Workflow",
+      "installs": 992
     },
     {
-      "name": "level-design",
+      "name": "game-feel",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "category": "Uncategorized",
-      "installs": 847
+      "installs": 991
     },
     {
-      "name": "receiving-code-review",
+      "name": "test-driven-development",
       "source": "obra/superpowers",
-      "category": "Developer Workflow",
-      "installs": 846
+      "category": "Testing & QA",
+      "installs": 989
     },
     {
-      "name": "writing-skills",
-      "source": "obra/superpowers",
-      "category": "Documentation & Writing",
-      "installs": 846
+      "name": "ultracave",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 983
     },
     {
-      "name": "finishing-a-development-branch",
-      "source": "obra/superpowers",
-      "category": "Developer Workflow",
-      "installs": 846
-    },
-    {
-      "name": "create-game-assets",
+      "name": "game-ui-ux",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "category": "Uncategorized",
-      "installs": 845
+      "installs": 982
     },
     {
-      "name": "pptx",
+      "name": "caveman-review",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 981
+    },
+    {
+      "name": "caveman-help",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 968
+    },
+    {
+      "name": "writing-plans",
+      "source": "obra/superpowers",
+      "category": "Developer Workflow",
+      "installs": 966
+    },
+    {
+      "name": "skill-creator",
       "source": "anthropics/skills",
-      "category": "AI & ML",
-      "installs": 842
-    },
-    {
-      "name": "ai-seo",
-      "source": "coreyhaines31/marketingskills",
-      "category": "AI & ML",
-      "installs": 841
-    },
-    {
-      "name": "godot-gdscript",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 840
-    },
-    {
-      "name": "camera-systems",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 839
-    },
-    {
-      "name": "sentry-cli",
-      "source": "sentry/dev",
       "category": "Developer Workflow",
-      "installs": 835
+      "installs": 956
     },
     {
-      "name": "sharpen",
+      "name": "investigate-first",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 953
+    },
+    {
+      "name": "safe-refactor",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 951
+    },
+    {
+      "name": "surgical-patch",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 948
+    },
+    {
+      "name": "megacave",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 948
+    },
+    {
+      "name": "cavecrew",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 946
+    },
+    {
+      "name": "verify-and-stop",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 944
+    },
+    {
+      "name": "caveman-optimize",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 943
+    },
+    {
+      "name": "caveman-explore",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 943
+    },
+    {
+      "name": "caveman-stats",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 942
+    },
+    {
+      "name": "lean-build",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 941
+    },
+    {
+      "name": "bmad",
+      "source": "bmad-code-org/bmad-method",
+      "category": "Uncategorized",
+      "installs": 938
+    },
+    {
+      "name": "bmod-core-tools",
+      "source": "bmad-code-org/bmad-method",
+      "category": "Uncategorized",
+      "installs": 936
+    },
+    {
+      "name": "threejs-animation",
+      "source": "cloudai-x/threejs-skills",
+      "category": "Uncategorized",
+      "installs": 936
+    },
+    {
+      "name": "caveman-evidence-review",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 935
+    },
+    {
+      "name": "migration",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 934
+    },
+    {
+      "name": "caveman-learn",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 931
+    },
+    {
+      "name": "caveman-manage",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 931
+    },
+    {
+      "name": "bmad-facilitate",
+      "source": "bmad-code-org/bmad-method",
+      "category": "Uncategorized",
+      "installs": 928
+    },
+    {
+      "name": "bmad-brainstorming",
+      "source": "bmad-code-org/bmad-method",
+      "category": "Uncategorized",
+      "installs": 927
+    },
+    {
+      "name": "caveman-discover",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 927
+    },
+    {
+      "name": "caveman-setup",
+      "source": "juliusbrussee/caveman",
+      "category": "Uncategorized",
+      "installs": 926
+    },
+    {
+      "name": "supabase-postgres-best-practices",
+      "source": "supabase/agent-skills",
+      "category": "Platform SDK",
+      "installs": 926
+    },
+    {
+      "name": "unslop",
       "source": "backnotprop/pstack",
       "category": "Uncategorized",
-      "installs": 831
+      "installs": 926
     },
     {
-      "name": "godot-ui-control",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "name": "bmad-shard-pro",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 827
+      "installs": 925
     },
     {
-      "name": "how",
-      "source": "backnotprop/pstack",
+      "name": "bmad-deep-recon",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 827
+      "installs": 924
     },
     {
-      "name": "ponytail-review",
-      "source": "dietrichgebert/ponytail",
+      "name": "bmad-customize",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 827
+      "installs": 924
     },
     {
-      "name": "roblox-luau",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "name": "bmad-ingest",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 826
+      "installs": 923
     },
     {
-      "name": "interrogate",
-      "source": "backnotprop/pstack",
+      "name": "bmad-forge-idea",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 826
+      "installs": 922
     },
     {
-      "name": "godot-nodes-scenes",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "name": "bmad-party-mode",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 825
+      "installs": 922
     },
     {
-      "name": "game-ai",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "name": "bmad-advanced-elicitation",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 825
+      "installs": 922
     },
     {
-      "name": "in-your-own-words",
-      "source": "backnotprop/pstack",
+      "name": "bmad-review",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 824
+      "installs": 921
     },
     {
-      "name": "dispatching-parallel-agents",
-      "source": "obra/superpowers",
-      "category": "AI & ML",
-      "installs": 823
-    },
-    {
-      "name": "arena",
-      "source": "backnotprop/pstack",
+      "name": "bmad-agent-po",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 822
+      "installs": 919
     },
     {
-      "name": "using-git-worktrees",
-      "source": "obra/superpowers",
-      "category": "Developer Workflow",
-      "installs": 822
-    },
-    {
-      "name": "input-systems",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "name": "bmod-method",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 821
+      "installs": 918
     },
     {
       "name": "create-verification-skill",
       "source": "backnotprop/pstack",
       "category": "Uncategorized",
-      "installs": 821
+      "installs": 917
     },
     {
-      "name": "save-systems",
+      "name": "bmad-walkthrough",
+      "source": "bmad-code-org/bmad-method",
+      "category": "Uncategorized",
+      "installs": 916
+    },
+    {
+      "name": "audio-design",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "category": "Uncategorized",
-      "installs": 821
+      "installs": 916
     },
     {
-      "name": "shader-programming",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "name": "bmad-agent-architect",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 821
+      "installs": 916
     },
     {
-      "name": "why",
-      "source": "backnotprop/pstack",
+      "name": "bmad-build",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 820
+      "installs": 916
     },
     {
-      "name": "design-system",
-      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "category": "Frontend & UI",
-      "installs": 819
-    },
-    {
-      "name": "game-visuals",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "name": "bmad-retrospective",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 819
+      "installs": 916
     },
     {
-      "name": "social",
-      "source": "coreyhaines31/marketingskills",
+      "name": "bmad-build-auto",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 819
+      "installs": 915
     },
     {
-      "name": "agent-browser",
-      "source": "whytryharder/superpowers",
-      "category": "Browser & Automation",
-      "installs": 818
-    },
-    {
-      "name": "ai-video-generation",
-      "source": "whytryharder/superpowers",
-      "category": "AI & ML",
-      "installs": 818
-    },
-    {
-      "name": "ai-avatar-video",
-      "source": "whytryharder/superpowers",
-      "category": "AI & ML",
-      "installs": 818
-    },
-    {
-      "name": "ai-image-generation",
-      "source": "whytryharder/superpowers",
-      "category": "AI & ML",
-      "installs": 818
-    },
-    {
-      "name": "twitter-automation",
-      "source": "whytryharder/superpowers",
-      "category": "Browser & Automation",
-      "installs": 818
-    },
-    {
-      "name": "blast-radius",
-      "source": "backnotprop/pstack",
+      "name": "bmad-code-review",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 817
+      "installs": 915
     },
     {
-      "name": "architect",
-      "source": "backnotprop/pstack",
+      "name": "bmad-agent-pm",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 817
+      "installs": 914
     },
     {
-      "name": "poteto-mode",
-      "source": "backnotprop/pstack",
+      "name": "bmad-agent-ux-designer",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 816
+      "installs": 913
     },
     {
-      "name": "neon-postgres",
-      "source": "neondatabase/agent-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 816
-    },
-    {
-      "name": "typescript-best-practices",
-      "source": "backnotprop/pstack",
+      "name": "bmad-project-context",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 815
+      "installs": 913
+    },
+    {
+      "name": "bmad-agent-analyst",
+      "source": "bmad-code-org/bmad-method",
+      "category": "Uncategorized",
+      "installs": 912
     },
     {
       "name": "correct",
       "source": "backnotprop/pstack",
       "category": "Uncategorized",
-      "installs": 815
+      "installs": 912
     },
     {
-      "name": "physics-tuning",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "name": "bmad-agent-dev",
+      "source": "bmad-code-org/bmad-method",
       "category": "Uncategorized",
-      "installs": 814
+      "installs": 912
     },
     {
-      "name": "godot-animation",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "name": "modern-web-guidance",
+      "source": "googlechrome/modern-web-guidance",
       "category": "Uncategorized",
-      "installs": 814
-    },
-    {
-      "name": "technical-writing",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 813
-    },
-    {
-      "name": "bro",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 813
-    },
-    {
-      "name": "roblox-ui",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 810
-    },
-    {
-      "name": "godot-shaders",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 809
-    },
-    {
-      "name": "principle-encode-lessons-in-structure",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 809
-    },
-    {
-      "name": "godot-gdscript-headless-testing",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 809
-    },
-    {
-      "name": "cro",
-      "source": "coreyhaines31/marketingskills",
-      "category": "Uncategorized",
-      "installs": 808
-    },
-    {
-      "name": "principle-fix-root-causes",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 808
-    },
-    {
-      "name": "procedural-gen",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 808
-    },
-    {
-      "name": "principle-prove-it-works",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 807
-    },
-    {
-      "name": "show-me-your-work",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 807
+      "installs": 911
     },
     {
       "name": "maintain-verification-skill",
       "source": "backnotprop/pstack",
       "category": "Uncategorized",
-      "installs": 807
+      "installs": 910
     },
     {
-      "name": "ui-styling",
-      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "category": "Frontend & UI",
-      "installs": 806
+      "name": "level-design",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 904
     },
     {
-      "name": "principle-boundary-discipline",
+      "name": "create-game-assets",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 901
+    },
+    {
+      "name": "threejs-lighting",
+      "source": "cloudai-x/threejs-skills",
+      "category": "Uncategorized",
+      "installs": 900
+    },
+    {
+      "name": "threejs-fundamentals",
+      "source": "cloudai-x/threejs-skills",
+      "category": "Uncategorized",
+      "installs": 894
+    },
+    {
+      "name": "threejs-materials",
+      "source": "cloudai-x/threejs-skills",
+      "category": "Uncategorized",
+      "installs": 894
+    },
+    {
+      "name": "executing-plans",
+      "source": "obra/superpowers",
+      "category": "Developer Workflow",
+      "installs": 894
+    },
+    {
+      "name": "performance-optimization",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 892
+    },
+    {
+      "name": "game-ai",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 890
+    },
+    {
+      "name": "save-systems",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 889
+    },
+    {
+      "name": "threejs-shaders",
+      "source": "cloudai-x/threejs-skills",
+      "category": "Uncategorized",
+      "installs": 888
+    },
+    {
+      "name": "camera-systems",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 886
+    },
+    {
+      "name": "requesting-code-review",
+      "source": "obra/superpowers",
+      "category": "Developer Workflow",
+      "installs": 886
+    },
+    {
+      "name": "how",
       "source": "backnotprop/pstack",
       "category": "Uncategorized",
-      "installs": 806
+      "installs": 886
     },
     {
-      "name": "swarm",
+      "name": "sharpen",
       "source": "backnotprop/pstack",
       "category": "Uncategorized",
-      "installs": 806
+      "installs": 883
     },
     {
-      "name": "principle-attack-the-premise",
+      "name": "why",
       "source": "backnotprop/pstack",
       "category": "Uncategorized",
-      "installs": 805
+      "installs": 883
     },
     {
-      "name": "principle-foundational-thinking",
+      "name": "bro",
       "source": "backnotprop/pstack",
       "category": "Uncategorized",
-      "installs": 805
+      "installs": 881
+    },
+    {
+      "name": "godot-ui-control",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 881
+    },
+    {
+      "name": "bmad-qa-generate-e2e-tests",
+      "source": "bmad-code-org/bmad-method",
+      "category": "Uncategorized",
+      "installs": 880
+    },
+    {
+      "name": "game-visuals",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 879
+    },
+    {
+      "name": "godot-gdscript",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 879
+    },
+    {
+      "name": "poteto-mode",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 878
+    },
+    {
+      "name": "blast-radius",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 877
+    },
+    {
+      "name": "in-your-own-words",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 877
+    },
+    {
+      "name": "interrogate",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 874
+    },
+    {
+      "name": "arena",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 873
+    },
+    {
+      "name": "architect",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 872
+    },
+    {
+      "name": "typescript-best-practices",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 871
+    },
+    {
+      "name": "technical-writing",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 871
+    },
+    {
+      "name": "principle-fix-root-causes",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 870
+    },
+    {
+      "name": "input-systems",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 870
+    },
+    {
+      "name": "principle-prove-it-works",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 869
+    },
+    {
+      "name": "principle-encode-lessons-in-structure",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 869
     },
     {
       "name": "principle-type-system-discipline",
       "source": "backnotprop/pstack",
       "category": "Uncategorized",
-      "installs": 805
-    },
-    {
-      "name": "principle-model-the-domain",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 805
-    },
-    {
-      "name": "principle-explain-the-number",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 805
-    },
-    {
-      "name": "principle-exhaust-the-design-space",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 805
-    },
-    {
-      "name": "banner-design",
-      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "category": "Frontend & UI",
-      "installs": 804
-    },
-    {
-      "name": "principle-experience-first",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "figure-it-out",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "principle-subtract-before-you-add",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "poteto-help",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "principle-test-behavior-not-implementation",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "principle-separate-before-serializing-shared-state",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "principle-minimize-reader-load",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "principle-build-the-lever",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "principle-sequence-verifiable-units",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "principle-outcome-oriented-execution",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "principle-redesign-from-first-principles",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "principle-migrate-callers-then-delete-legacy-apis",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "principle-make-operations-idempotent",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "automate-me",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "principle-guard-the-context-window",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "godot-3d-essentials",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "principle-laziness-protocol",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 804
-    },
-    {
-      "name": "principle-never-block-on-the-human",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 803
-    },
-    {
-      "name": "benchmark-checklist",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 803
-    },
-    {
-      "name": "teach",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 802
+      "installs": 869
     },
     {
       "name": "no-comments",
       "source": "backnotprop/pstack",
       "category": "Uncategorized",
-      "installs": 802
+      "installs": 868
     },
     {
-      "name": "godot-signals-groups",
+      "name": "principle-boundary-discipline",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 868
+    },
+    {
+      "name": "principle-redesign-from-first-principles",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 867
+    },
+    {
+      "name": "godot-shaders",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "category": "Uncategorized",
-      "installs": 802
+      "installs": 866
     },
     {
-      "name": "tdd",
-      "source": "backnotprop/pstack",
+      "name": "shader-programming",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "category": "Uncategorized",
-      "installs": 801
-    },
-    {
-      "name": "setup-pstack",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 801
-    },
-    {
-      "name": "reflect",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 801
-    },
-    {
-      "name": "create-formal-verification-skill",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 800
-    },
-    {
-      "name": "maintain-formal-verification-skill",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 799
-    },
-    {
-      "name": "recall",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 799
+      "installs": 866
     },
     {
       "name": "statechart",
       "source": "backnotprop/pstack",
       "category": "Uncategorized",
-      "installs": 798
+      "installs": 866
+    },
+    {
+      "name": "principle-subtract-before-you-add",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 866
+    },
+    {
+      "name": "principle-separate-before-serializing-shared-state",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 865
+    },
+    {
+      "name": "principle-laziness-protocol",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 865
+    },
+    {
+      "name": "principle-make-operations-idempotent",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 865
+    },
+    {
+      "name": "principle-minimize-reader-load",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 864
+    },
+    {
+      "name": "threejs-postprocessing",
+      "source": "cloudai-x/threejs-skills",
+      "category": "Uncategorized",
+      "installs": 864
+    },
+    {
+      "name": "benchmark-checklist",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 864
+    },
+    {
+      "name": "principle-sequence-verifiable-units",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 864
+    },
+    {
+      "name": "principle-guard-the-context-window",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 864
+    },
+    {
+      "name": "principle-attack-the-premise",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 864
+    },
+    {
+      "name": "principle-test-behavior-not-implementation",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 864
+    },
+    {
+      "name": "swarm",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 864
+    },
+    {
+      "name": "show-me-your-work",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 863
+    },
+    {
+      "name": "create-formal-verification-skill",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 863
+    },
+    {
+      "name": "principle-foundational-thinking",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 863
+    },
+    {
+      "name": "principle-experience-first",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 863
     },
     {
       "name": "ketchup",
       "source": "backnotprop/pstack",
       "category": "Uncategorized",
-      "installs": 798
+      "installs": 863
+    },
+    {
+      "name": "godot-nodes-scenes",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 862
+    },
+    {
+      "name": "principle-build-the-lever",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 862
+    },
+    {
+      "name": "poteto-help",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 862
+    },
+    {
+      "name": "setup-pstack",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 862
+    },
+    {
+      "name": "principle-migrate-callers-then-delete-legacy-apis",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 862
+    },
+    {
+      "name": "principle-exhaust-the-design-space",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 862
+    },
+    {
+      "name": "procedural-gen",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 862
+    },
+    {
+      "name": "principle-explain-the-number",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 862
+    },
+    {
+      "name": "principle-model-the-domain",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 862
+    },
+    {
+      "name": "godot-animation",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 862
+    },
+    {
+      "name": "principle-never-block-on-the-human",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 862
+    },
+    {
+      "name": "principle-outcome-oriented-execution",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 862
+    },
+    {
+      "name": "roblox-luau",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 861
+    },
+    {
+      "name": "reflect",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 861
+    },
+    {
+      "name": "automate-me",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 861
+    },
+    {
+      "name": "teach",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 860
+    },
+    {
+      "name": "recall",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 860
+    },
+    {
+      "name": "figure-it-out",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 860
+    },
+    {
+      "name": "maintain-formal-verification-skill",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 860
+    },
+    {
+      "name": "godot-gdscript-headless-testing",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 860
+    },
+    {
+      "name": "tdd",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 859
+    },
+    {
+      "name": "threejs-geometry",
+      "source": "cloudai-x/threejs-skills",
+      "category": "Uncategorized",
+      "installs": 857
     },
     {
       "name": "godot-physics",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "category": "Uncategorized",
-      "installs": 797
-    },
-    {
-      "name": "godot-export",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 794
-    },
-    {
-      "name": "godot-resources",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 793
-    },
-    {
-      "name": "router",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 793
-    },
-    {
-      "name": "make-bot-ui",
-      "source": "backnotprop/pstack",
-      "category": "Uncategorized",
-      "installs": 792
-    },
-    {
-      "name": "unity-csharp-scripting",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 792
-    },
-    {
-      "name": "dialogue-systems",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 791
-    },
-    {
-      "name": "roblox-studio-workflow",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 791
-    },
-    {
-      "name": "godot-2d-movement",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 790
-    },
-    {
-      "name": "roblox-networking",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 789
-    },
-    {
-      "name": "roblox-datastores",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 788
-    },
-    {
-      "name": "ai-behavior-trees-utility-ai",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 788
+      "installs": 856
     },
     {
       "name": "ketchup-video",
       "source": "backnotprop/pstack",
       "category": "Uncategorized",
-      "installs": 788
+      "installs": 856
+    },
+    {
+      "name": "game-docs",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 855
+    },
+    {
+      "name": "router",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 855
+    },
+    {
+      "name": "make-bot-ui",
+      "source": "backnotprop/pstack",
+      "category": "Uncategorized",
+      "installs": 855
+    },
+    {
+      "name": "godot-3d-essentials",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 854
+    },
+    {
+      "name": "godot-export",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 853
+    },
+    {
+      "name": "physics-tuning",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 853
+    },
+    {
+      "name": "godot-signals-groups",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 853
     },
     {
       "name": "game-loop",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "category": "Uncategorized",
+      "installs": 851
+    },
+    {
+      "name": "roblox-ui",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 849
+    },
+    {
+      "name": "godot-audio",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 848
+    },
+    {
+      "name": "playwright-cli",
+      "source": "microsoft/playwright-cli",
+      "category": "Browser & Automation",
+      "installs": 848
+    },
+    {
+      "name": "godot-resources",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 847
+    },
+    {
+      "name": "roblox-studio-workflow",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 846
+    },
+    {
+      "name": "dialogue-systems",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 845
+    },
+    {
+      "name": "roblox-networking",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 843
+    },
+    {
+      "name": "threejs-performance",
+      "source": "cloudai-x/threejs-skills",
+      "category": "Uncategorized",
+      "installs": 842
+    },
+    {
+      "name": "godot-2d-movement",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 841
+    },
+    {
+      "name": "ai-behavior-trees-utility-ai",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 840
+    },
+    {
+      "name": "roblox-datastores",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 839
+    },
+    {
+      "name": "unity-csharp-scripting",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 839
+    },
+    {
+      "name": "ai-video-generation",
+      "source": "whytryharder/superpowers",
+      "category": "AI & ML",
+      "installs": 838
+    },
+    {
+      "name": "prototype-fast",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 837
+    },
+    {
+      "name": "ai-avatar-video",
+      "source": "whytryharder/superpowers",
+      "category": "AI & ML",
+      "installs": 837
+    },
+    {
+      "name": "twitter-automation",
+      "source": "whytryharder/superpowers",
+      "category": "Browser & Automation",
+      "installs": 837
+    },
+    {
+      "name": "agent-browser",
+      "source": "whytryharder/superpowers",
+      "category": "Browser & Automation",
+      "installs": 837
+    },
+    {
+      "name": "ai-image-generation",
+      "source": "whytryharder/superpowers",
+      "category": "AI & ML",
+      "installs": 837
+    },
+    {
+      "name": "threejs-react-three-fiber",
+      "source": "cloudai-x/threejs-skills",
+      "category": "Uncategorized",
+      "installs": 836
+    },
+    {
+      "name": "threejs-interaction",
+      "source": "cloudai-x/threejs-skills",
+      "category": "Uncategorized",
+      "installs": 835
+    },
+    {
+      "name": "web-game-playtest",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 835
+    },
+    {
+      "name": "roblox-characters",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 834
+    },
+    {
+      "name": "rpg",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 833
+    },
+    {
+      "name": "roblox-simulator-economy",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 833
+    },
+    {
+      "name": "godot-tilemap",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 829
+    },
+    {
+      "name": "roguelike",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 828
+    },
+    {
+      "name": "godot-multiplayer",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 827
+    },
+    {
+      "name": "roblox-physics",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 827
+    },
+    {
+      "name": "godot-csharp",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 824
+    },
+    {
+      "name": "puzzle",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 823
+    },
+    {
+      "name": "steam-publish",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 823
+    },
+    {
+      "name": "platformer",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 822
+    },
+    {
+      "name": "phaser-core",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 822
+    },
+    {
+      "name": "survival-crafting",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 822
+    },
+    {
+      "name": "fps-shooter",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 821
+    },
+    {
+      "name": "unity-scriptableobjects",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 820
+    },
+    {
+      "name": "card-game",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 819
+    },
+    {
+      "name": "threejs-loaders",
+      "source": "cloudai-x/threejs-skills",
+      "category": "Uncategorized",
+      "installs": 819
+    },
+    {
+      "name": "writing-skills",
+      "source": "obra/superpowers",
+      "category": "Documentation & Writing",
+      "installs": 819
+    },
+    {
+      "name": "threejs-gltf-loading",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 819
+    },
+    {
+      "name": "finishing-a-development-branch",
+      "source": "obra/superpowers",
+      "category": "Developer Workflow",
+      "installs": 819
+    },
+    {
+      "name": "tower-defense",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 818
+    },
+    {
+      "name": "unity-input-system",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 818
+    },
+    {
+      "name": "receiving-code-review",
+      "source": "obra/superpowers",
+      "category": "Developer Workflow",
+      "installs": 818
+    },
+    {
+      "name": "unity-animation",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 817
+    },
+    {
+      "name": "game-jam",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 816
+    },
+    {
+      "name": "threejs-scene-setup",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 816
+    },
+    {
+      "name": "unity-build-pipeline",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 815
+    },
+    {
+      "name": "threejs-materials-lighting",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 815
+    },
+    {
+      "name": "threejs-textures",
+      "source": "cloudai-x/threejs-skills",
+      "category": "Uncategorized",
+      "installs": 814
+    },
+    {
+      "name": "itch-publish",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 814
+    },
+    {
+      "name": "visual-novel",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 813
+    },
+    {
+      "name": "unreal-cpp-gameplay",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 813
+    },
+    {
+      "name": "unity-physics",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 812
+    },
+    {
+      "name": "unreal-blueprints",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 811
+    },
+    {
+      "name": "unreal-enhanced-input",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 810
+    },
+    {
+      "name": "unreal-packaging",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 810
+    },
+    {
+      "name": "ai-seo",
+      "source": "coreyhaines31/marketingskills",
+      "category": "AI & ML",
+      "installs": 809
+    },
+    {
+      "name": "unreal-niagara",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 808
+    },
+    {
+      "name": "phaser-arcade-physics",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 808
+    },
+    {
+      "name": "using-superpowers",
+      "source": "obra/superpowers",
+      "category": "AI & ML",
+      "installs": 807
+    },
+    {
+      "name": "unreal-behavior-trees",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 807
+    },
+    {
+      "name": "pixijs-rendering",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 806
+    },
+    {
+      "name": "unity-navmesh",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 805
+    },
+    {
+      "name": "unity-build-size",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 804
+    },
+    {
+      "name": "threejs-asset-pipeline",
+      "source": "cloudai-x/threejs-skills",
+      "category": "Uncategorized",
+      "installs": 804
+    },
+    {
+      "name": "content-strategy",
+      "source": "coreyhaines31/marketingskills",
+      "category": "Documentation & Writing",
+      "installs": 803
+    },
+    {
+      "name": "bevy-ecs",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 803
+    },
+    {
+      "name": "subagent-driven-development",
+      "source": "obra/superpowers",
+      "category": "Developer Workflow",
+      "installs": 803
+    },
+    {
+      "name": "ebitengine-game",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 800
+    },
+    {
+      "name": "dispatching-parallel-agents",
+      "source": "obra/superpowers",
+      "category": "AI & ML",
+      "installs": 798
+    },
+    {
+      "name": "love2d-core",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 798
+    },
+    {
+      "name": "unity-tilemap-2d",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 798
+    },
+    {
+      "name": "pygame-core",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 798
+    },
+    {
+      "name": "defold-core",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "category": "Uncategorized",
+      "installs": 796
+    },
+    {
+      "name": "using-git-worktrees",
+      "source": "obra/superpowers",
+      "category": "Developer Workflow",
+      "installs": 792
+    },
+    {
+      "name": "post-purchase-upsell-flow",
+      "source": "autonnel/autonnel-skills",
+      "category": "Backend & API",
+      "installs": 790
+    },
+    {
+      "name": "sales-funnel-blueprint",
+      "source": "autonnel/autonnel-skills",
+      "category": "Backend & API",
+      "installs": 787
+    },
+    {
+      "name": "funnel-platform-picker",
+      "source": "autonnel/autonnel-skills",
+      "category": "Cloud & Infrastructure",
       "installs": 786
     },
     {
       "name": "self-hosted-funnel-launch",
       "source": "autonnel/autonnel-skills",
       "category": "Cloud & Infrastructure",
-      "installs": 786
-    },
-    {
-      "name": "neon",
-      "source": "neondatabase/agent-skills",
-      "category": "Cloud & Infrastructure",
       "installs": 785
-    },
-    {
-      "name": "godot-audio",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 784
-    },
-    {
-      "name": "landing-page-conversion-audit",
-      "source": "autonnel/autonnel-skills",
-      "category": "Frontend & UI",
-      "installs": 783
-    },
-    {
-      "name": "prototype-fast",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 783
-    },
-    {
-      "name": "game-docs",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 783
-    },
-    {
-      "name": "design",
-      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "category": "Frontend & UI",
-      "installs": 783
-    },
-    {
-      "name": "brand",
-      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "category": "Frontend & UI",
-      "installs": 782
-    },
-    {
-      "name": "funnel-platform-picker",
-      "source": "autonnel/autonnel-skills",
-      "category": "Cloud & Infrastructure",
-      "installs": 780
-    },
-    {
-      "name": "rpg",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 779
     },
     {
       "name": "server-side-conversion-tracking",
       "source": "autonnel/autonnel-skills",
       "category": "Backend & API",
-      "installs": 777
+      "installs": 785
     },
     {
-      "name": "roblox-physics",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 774
-    },
-    {
-      "name": "roblox-characters",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 773
-    },
-    {
-      "name": "web-game-playtest",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 773
-    },
-    {
-      "name": "roguelike",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 772
-    },
-    {
-      "name": "slides",
-      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "landing-page-conversion-audit",
+      "source": "autonnel/autonnel-skills",
       "category": "Frontend & UI",
-      "installs": 772
-    },
-    {
-      "name": "post-purchase-upsell-flow",
-      "source": "autonnel/autonnel-skills",
-      "category": "Backend & API",
-      "installs": 771
-    },
-    {
-      "name": "roblox-simulator-economy",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 770
-    },
-    {
-      "name": "godot-tilemap",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 770
-    },
-    {
-      "name": "puzzle",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 769
-    },
-    {
-      "name": "godot-multiplayer",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 768
-    },
-    {
-      "name": "unity-scriptableobjects",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 767
-    },
-    {
-      "name": "survival-crafting",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 767
-    },
-    {
-      "name": "tower-defense",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 766
-    },
-    {
-      "name": "steam-publish",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 764
-    },
-    {
-      "name": "card-game",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 764
-    },
-    {
-      "name": "sales-funnel-blueprint",
-      "source": "autonnel/autonnel-skills",
-      "category": "Backend & API",
-      "installs": 764
-    },
-    {
-      "name": "fps-shooter",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 764
-    },
-    {
-      "name": "playwright-cli",
-      "source": "microsoft/playwright-cli",
-      "category": "Browser & Automation",
-      "installs": 764
-    },
-    {
-      "name": "unity-animation",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 761
-    },
-    {
-      "name": "godot-csharp",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 761
-    },
-    {
-      "name": "platformer",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 761
-    },
-    {
-      "name": "copy-editing",
-      "source": "coreyhaines31/marketingskills",
-      "category": "Documentation & Writing",
-      "installs": 761
-    },
-    {
-      "name": "itch-publish",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 761
-    },
-    {
-      "name": "docx",
-      "source": "anthropics/skills",
-      "category": "AI & ML",
-      "installs": 760
-    },
-    {
-      "name": "unity-input-system",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 760
+      "installs": 777
     },
     {
       "name": "marketing-psychology",
       "source": "coreyhaines31/marketingskills",
       "category": "AI & ML",
-      "installs": 760
+      "installs": 774
     },
     {
-      "name": "threejs-materials-lighting",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 760
-    },
-    {
-      "name": "threejs-gltf-loading",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 760
-    },
-    {
-      "name": "phaser-core",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 758
-    },
-    {
-      "name": "visual-novel",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 758
-    },
-    {
-      "name": "game-jam",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 757
-    },
-    {
-      "name": "unity-physics",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 757
-    },
-    {
-      "name": "unity-build-pipeline",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 756
-    },
-    {
-      "name": "threejs-scene-setup",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 753
-    },
-    {
-      "name": "unity-navmesh",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 753
-    },
-    {
-      "name": "unreal-blueprints",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 752
-    },
-    {
-      "name": "unreal-packaging",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 751
-    },
-    {
-      "name": "unreal-enhanced-input",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 751
-    },
-    {
-      "name": "canvas-design",
-      "source": "anthropics/skills",
-      "category": "Frontend & UI",
-      "installs": 751
-    },
-    {
-      "name": "offers",
+      "name": "cro",
       "source": "coreyhaines31/marketingskills",
-      "category": "Developer Workflow",
-      "installs": 751
-    },
-    {
-      "name": "unreal-niagara",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "category": "Uncategorized",
-      "installs": 750
+      "installs": 772
     },
     {
-      "name": "phaser-arcade-physics",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "name": "security-audit",
+      "source": "cloudflare/security-audit-skill",
+      "category": "Uncategorized",
+      "installs": 767
+    },
+    {
+      "name": "social",
+      "source": "coreyhaines31/marketingskills",
+      "category": "Uncategorized",
+      "installs": 763
+    },
+    {
+      "name": "ponytail-review",
+      "source": "dietrichgebert/ponytail",
       "category": "Uncategorized",
       "installs": 749
     },
     {
-      "name": "unreal-cpp-gameplay",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
+      "name": "neon-postgres",
+      "source": "neondatabase/agent-skills",
+      "category": "Cloud & Infrastructure",
       "installs": 749
     },
     {
-      "name": "unity-build-size",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 748
+      "name": "mastra",
+      "source": "mastra-ai/skills",
+      "category": "AI & ML",
+      "installs": 747
     },
     {
-      "name": "pixijs-rendering",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 748
-    },
-    {
-      "name": "unity-tilemap-2d",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 746
-    },
-    {
-      "name": "unreal-behavior-trees",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 746
-    },
-    {
-      "name": "product-marketing",
-      "source": "coreyhaines31/marketingskills",
-      "category": "Uncategorized",
+      "name": "ai-video-generation",
+      "source": "skills-shell/superpowers",
+      "category": "AI & ML",
       "installs": 741
     },
     {
-      "name": "pricing",
-      "source": "coreyhaines31/marketingskills",
-      "category": "Uncategorized",
-      "installs": 738
+      "name": "ai-image-generation",
+      "source": "skills-shell/superpowers",
+      "category": "AI & ML",
+      "installs": 741
+    },
+    {
+      "name": "twitter-automation",
+      "source": "skills-shell/superpowers",
+      "category": "Browser & Automation",
+      "installs": 740
+    },
+    {
+      "name": "ai-avatar-video",
+      "source": "skills-shell/superpowers",
+      "category": "AI & ML",
+      "installs": 740
     },
     {
       "name": "ad-creative",
       "source": "coreyhaines31/marketingskills",
       "category": "Documentation & Writing",
-      "installs": 738
+      "installs": 732
     },
     {
-      "name": "bevy-ecs",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "name": "copy-editing",
+      "source": "coreyhaines31/marketingskills",
+      "category": "Documentation & Writing",
+      "installs": 727
+    },
+    {
+      "name": "ai-image-generation",
+      "source": "bankai-skills/superpowers",
+      "category": "AI & ML",
+      "installs": 719
+    },
+    {
+      "name": "product-marketing",
+      "source": "coreyhaines31/marketingskills",
       "category": "Uncategorized",
-      "installs": 737
+      "installs": 719
     },
     {
-      "name": "love2d-core",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 736
+      "name": "twitter-automation",
+      "source": "bankai-skills/superpowers",
+      "category": "Browser & Automation",
+      "installs": 718
     },
     {
-      "name": "ebitengine-game",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 736
+      "name": "ai-video-generation",
+      "source": "bankai-skills/superpowers",
+      "category": "AI & ML",
+      "installs": 718
     },
     {
-      "name": "pygame-core",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 734
+      "name": "ai-avatar-video",
+      "source": "bankai-skills/superpowers",
+      "category": "AI & ML",
+      "installs": 718
     },
     {
-      "name": "defold-core",
-      "source": "gamedev-skills/awesome-gamedev-agent-skills",
-      "category": "Uncategorized",
-      "installs": 734
+      "name": "neon",
+      "source": "neondatabase/agent-skills",
+      "category": "Cloud & Infrastructure",
+      "installs": 718
     },
     {
-      "name": "pdf",
+      "name": "pptx",
       "source": "anthropics/skills",
       "category": "AI & ML",
-      "installs": 734
+      "installs": 718
+    },
+    {
+      "name": "ai-video-generation",
+      "source": "its-a-skill-issue/superpowers",
+      "category": "AI & ML",
+      "installs": 717
+    },
+    {
+      "name": "ai-avatar-video",
+      "source": "its-a-skill-issue/superpowers",
+      "category": "AI & ML",
+      "installs": 716
+    },
+    {
+      "name": "twitter-automation",
+      "source": "its-a-skill-issue/superpowers",
+      "category": "Browser & Automation",
+      "installs": 716
+    },
+    {
+      "name": "ai-image-generation",
+      "source": "its-a-skill-issue/superpowers",
+      "category": "AI & ML",
+      "installs": 716
+    },
+    {
+      "name": "design-doc-mermaid",
+      "source": "spillwavesolutions/design-doc-mermaid",
+      "category": "Uncategorized",
+      "installs": 714
+    },
+    {
+      "name": "design-system",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "Frontend & UI",
+      "installs": 714
+    },
+    {
+      "name": "pricing",
+      "source": "coreyhaines31/marketingskills",
+      "category": "Uncategorized",
+      "installs": 714
+    },
+    {
+      "name": "offers",
+      "source": "coreyhaines31/marketingskills",
+      "category": "Developer Workflow",
+      "installs": 711
+    },
+    {
+      "name": "fastify-best-practices",
+      "source": "mcollina/skills",
+      "category": "Uncategorized",
+      "installs": 711
     },
     {
       "name": "diagnosing-superpowers",
       "source": "obra/superpowers",
       "category": "Uncategorized",
-      "installs": 734
+      "installs": 704
     },
     {
-      "name": "ai-image-generation",
-      "source": "bankai-skills/superpowers",
-      "category": "AI & ML",
-      "installs": 733
-    },
-    {
-      "name": "ai-video-generation",
-      "source": "bankai-skills/superpowers",
-      "category": "AI & ML",
-      "installs": 733
-    },
-    {
-      "name": "ai-avatar-video",
-      "source": "bankai-skills/superpowers",
-      "category": "AI & ML",
-      "installs": 732
-    },
-    {
-      "name": "twitter-automation",
-      "source": "bankai-skills/superpowers",
-      "category": "Browser & Automation",
-      "installs": 732
-    },
-    {
-      "name": "supabase",
-      "source": "supabase/agent-skills",
-      "category": "Backend & API",
-      "installs": 728
-    },
-    {
-      "name": "ai-image-generation",
-      "source": "skills-shell/superpowers",
-      "category": "AI & ML",
-      "installs": 715
-    },
-    {
-      "name": "ai-video-generation",
-      "source": "skills-shell/superpowers",
-      "category": "AI & ML",
-      "installs": 715
-    },
-    {
-      "name": "xlsx",
-      "source": "anthropics/skills",
-      "category": "AI & ML",
-      "installs": 713
-    },
-    {
-      "name": "twitter-automation",
-      "source": "skills-shell/superpowers",
-      "category": "Browser & Automation",
-      "installs": 711
-    },
-    {
-      "name": "ai-avatar-video",
-      "source": "skills-shell/superpowers",
-      "category": "AI & ML",
-      "installs": 711
-    },
-    {
-      "name": "cold-email",
-      "source": "coreyhaines31/marketingskills",
-      "category": "Documentation & Writing",
-      "installs": 709
-    },
-    {
-      "name": "ai-avatar-video",
-      "source": "its-a-skill-issue/superpowers",
-      "category": "AI & ML",
-      "installs": 703
-    },
-    {
-      "name": "twitter-automation",
-      "source": "its-a-skill-issue/superpowers",
-      "category": "Browser & Automation",
-      "installs": 703
-    },
-    {
-      "name": "ai-video-generation",
-      "source": "its-a-skill-issue/superpowers",
-      "category": "AI & ML",
-      "installs": 703
-    },
-    {
-      "name": "ai-image-generation",
-      "source": "its-a-skill-issue/superpowers",
-      "category": "AI & ML",
-      "installs": 703
-    },
-    {
-      "name": "marketing-plan",
-      "source": "coreyhaines31/marketingskills",
+      "name": "minimal-run-and-audit",
+      "source": "lllllllama/rigorpilot-skills",
       "category": "Uncategorized",
-      "installs": 693
+      "installs": 698
     },
     {
-      "name": "prospecting",
-      "source": "coreyhaines31/marketingskills",
+      "name": "ai-research-explore",
+      "source": "lllllllama/rigorpilot-skills",
       "category": "Uncategorized",
-      "installs": 692
+      "installs": 697
     },
     {
-      "name": "sales-enablement",
-      "source": "coreyhaines31/marketingskills",
-      "category": "Documentation & Writing",
-      "installs": 687
+      "name": "repo-intake-and-plan",
+      "source": "lllllllama/rigorpilot-skills",
+      "category": "Uncategorized",
+      "installs": 697
     },
     {
-      "name": "technical-writing",
-      "source": "riekelt/technical-writer",
-      "category": "Documentation & Writing",
-      "installs": 684
+      "name": "paper-context-resolver",
+      "source": "lllllllama/rigorpilot-skills",
+      "category": "Uncategorized",
+      "installs": 697
     },
     {
-      "name": "programmatic-seo",
-      "source": "coreyhaines31/marketingskills",
-      "category": "AI & ML",
-      "installs": 671
+      "name": "env-and-assets-bootstrap",
+      "source": "lllllllama/rigorpilot-skills",
+      "category": "Uncategorized",
+      "installs": 696
+    },
+    {
+      "name": "ai-research-reproduction",
+      "source": "lllllllama/rigorpilot-skills",
+      "category": "Uncategorized",
+      "installs": 696
+    },
+    {
+      "name": "analyze-project",
+      "source": "lllllllama/rigorpilot-skills",
+      "category": "Uncategorized",
+      "installs": 696
+    },
+    {
+      "name": "explore-run",
+      "source": "lllllllama/rigorpilot-skills",
+      "category": "Uncategorized",
+      "installs": 694
+    },
+    {
+      "name": "safe-debug",
+      "source": "lllllllama/rigorpilot-skills",
+      "category": "Uncategorized",
+      "installs": 694
+    },
+    {
+      "name": "ui-styling",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "Frontend & UI",
+      "installs": 694
+    },
+    {
+      "name": "explore-code",
+      "source": "lllllllama/rigorpilot-skills",
+      "category": "Uncategorized",
+      "installs": 694
+    },
+    {
+      "name": "run-train",
+      "source": "lllllllama/rigorpilot-skills",
+      "category": "Uncategorized",
+      "installs": 694
+    },
+    {
+      "name": "brand",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "Frontend & UI",
+      "installs": 688
+    },
+    {
+      "name": "banner-design",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "Frontend & UI",
+      "installs": 682
+    },
+    {
+      "name": "add-analytics-instrumentation",
+      "source": "amplitude/mcp-marketplace",
+      "category": "Platform SDK",
+      "installs": 680
+    },
+    {
+      "name": "diff-intake",
+      "source": "amplitude/mcp-marketplace",
+      "category": "Platform SDK",
+      "installs": 679
+    },
+    {
+      "name": "discover-analytics-patterns",
+      "source": "amplitude/mcp-marketplace",
+      "category": "Platform SDK",
+      "installs": 678
+    },
+    {
+      "name": "nx-workspace",
+      "source": "nrwl/nx-ai-agents-config",
+      "category": "Developer Workflow",
+      "installs": 678
+    },
+    {
+      "name": "discover-event-surfaces",
+      "source": "amplitude/mcp-marketplace",
+      "category": "Platform SDK",
+      "installs": 678
     },
     {
       "name": "schema",
       "source": "coreyhaines31/marketingskills",
       "category": "Uncategorized",
-      "installs": 671
+      "installs": 678
     },
     {
-      "name": "writing-runbooks",
-      "source": "riekelt/technical-writer",
-      "category": "Documentation & Writing",
-      "installs": 671
+      "name": "taxonomy",
+      "source": "amplitude/mcp-marketplace",
+      "category": "Platform SDK",
+      "installs": 677
     },
     {
-      "name": "writing-postmortems",
-      "source": "riekelt/technical-writer",
-      "category": "Documentation & Writing",
-      "installs": 670
+      "name": "instrument-events",
+      "source": "amplitude/mcp-marketplace",
+      "category": "Platform SDK",
+      "installs": 677
     },
     {
-      "name": "reviewing-technical-prose",
-      "source": "riekelt/technical-writer",
-      "category": "Documentation & Writing",
-      "installs": 670
-    },
-    {
-      "name": "writing-changelogs",
-      "source": "riekelt/technical-writer",
-      "category": "Documentation & Writing",
-      "installs": 670
-    },
-    {
-      "name": "writing-design-docs",
-      "source": "riekelt/technical-writer",
-      "category": "Documentation & Writing",
-      "installs": 670
-    },
-    {
-      "name": "emails",
-      "source": "coreyhaines31/marketingskills",
-      "category": "Uncategorized",
-      "installs": 670
-    },
-    {
-      "name": "documenting-legacy-codebases",
-      "source": "riekelt/technical-writer",
-      "category": "Documentation & Writing",
-      "installs": 670
-    },
-    {
-      "name": "customer-research",
-      "source": "coreyhaines31/marketingskills",
-      "category": "AI & ML",
-      "installs": 670
-    },
-    {
-      "name": "video",
-      "source": "coreyhaines31/marketingskills",
-      "category": "AI & ML",
-      "installs": 670
-    },
-    {
-      "name": "diagramming-processes",
-      "source": "riekelt/technical-writer",
-      "category": "Documentation & Writing",
-      "installs": 669
-    },
-    {
-      "name": "documenting-contracts",
-      "source": "riekelt/technical-writer",
-      "category": "Documentation & Writing",
-      "installs": 668
-    },
-    {
-      "name": "recording-decisions",
-      "source": "riekelt/technical-writer",
-      "category": "Documentation & Writing",
-      "installs": 667
-    },
-    {
-      "name": "writing-issues",
-      "source": "riekelt/technical-writer",
-      "category": "Documentation & Writing",
-      "installs": 667
-    },
-    {
-      "name": "ads",
-      "source": "coreyhaines31/marketingskills",
-      "category": "Uncategorized",
-      "installs": 664
-    },
-    {
-      "name": "site-architecture",
-      "source": "coreyhaines31/marketingskills",
+      "name": "slides",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "category": "Frontend & UI",
+      "installs": 676
+    },
+    {
+      "name": "sales-enablement",
+      "source": "coreyhaines31/marketingskills",
+      "category": "Documentation & Writing",
+      "installs": 672
+    },
+    {
+      "name": "design",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "Frontend & UI",
+      "installs": 670
+    },
+    {
+      "name": "canvas-design",
+      "source": "anthropics/skills",
+      "category": "Frontend & UI",
+      "installs": 667
+    },
+    {
+      "name": "multi-agent-review",
+      "source": "riekelt/multi-agent-review",
+      "category": "AI & ML",
       "installs": 662
+    },
+    {
+      "name": "cold-email",
+      "source": "coreyhaines31/marketingskills",
+      "category": "Documentation & Writing",
+      "installs": 660
     },
     {
       "name": "unslop",
@@ -3607,16 +3547,76 @@
       "installs": 659
     },
     {
+      "name": "supabase",
+      "source": "supabase/agent-skills",
+      "category": "Backend & API",
+      "installs": 657
+    },
+    {
+      "name": "ponytail-audit",
+      "source": "dietrichgebert/ponytail",
+      "category": "AI & ML",
+      "installs": 647
+    },
+    {
+      "name": "ads",
+      "source": "coreyhaines31/marketingskills",
+      "category": "Uncategorized",
+      "installs": 643
+    },
+    {
+      "name": "technical-writing",
+      "source": "riekelt/technical-writer",
+      "category": "Documentation & Writing",
+      "installs": 642
+    },
+    {
+      "name": "programmatic-seo",
+      "source": "coreyhaines31/marketingskills",
+      "category": "AI & ML",
+      "installs": 641
+    },
+    {
+      "name": "marketing-plan",
+      "source": "coreyhaines31/marketingskills",
+      "category": "Uncategorized",
+      "installs": 639
+    },
+    {
+      "name": "video",
+      "source": "coreyhaines31/marketingskills",
+      "category": "AI & ML",
+      "installs": 635
+    },
+    {
+      "name": "prospecting",
+      "source": "coreyhaines31/marketingskills",
+      "category": "Uncategorized",
+      "installs": 635
+    },
+    {
       "name": "analytics",
       "source": "coreyhaines31/marketingskills",
       "category": "Uncategorized",
-      "installs": 658
+      "installs": 627
     },
     {
-      "name": "writing-unit-tests",
+      "name": "guarding-architecture",
       "source": "riekelt/principal-engineer",
-      "category": "Testing & QA",
-      "installs": 655
+      "category": "Developer Workflow",
+      "installs": 625
+    },
+    {
+      "name": "pdf",
+      "source": "anthropics/skills",
+      "category": "AI & ML",
+      "installs": 624
+    },
+    {
+      "name": "customer-research",
+      "source": "coreyhaines31/marketingskills",
+      "category": "AI & ML",
+      "installs": 624
     }
   ]
 }
